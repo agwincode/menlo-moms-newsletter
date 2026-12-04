@@ -1,0 +1,30 @@
+{
+ "events": [
+  {"key": "sjw-charlie-brown", "url": "https://stanfordjazz.org/music-of-a-charlie-brown-christmas-2026/", "photos": true},
+  {"key": "rwc-hometown-holidays", "url": "https://redwoodcitydowntown.com/hometownholidays/", "photos": true},
+  {"key": "pillar-point-lighted-boats", "url": "https://www.smharbor.com/2026-12-12-lighted-boat-festival-pillar-point-harbor", "photos": true},
+  {"key": "mp-photos-with-santa", "url": "https://www.menlopark.gov/Citywide-calendar/Community-events/20261212-Photos-with-Santa", "photos": true},
+  {"key": "keplers-holiday-party", "url": "https://tinyurl.com/KeplersHolidayParty2026", "photos": true},
+  {"key": "guild-cosmic-charlie-brown", "url": "https://www.guildtheatre.com/shows/jason-crosby-s-cosmic-charlie-brown-christmas-13-dec-21d2a", "photos": true},
+  {"key": "pa-museum-hometown-holidays", "url": "https://paloaltomuseum.org/", "photos": true},
+  {"key": "mp-puppet-company", "url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Events/Events-for-children/20261213-Puppet-Company", "photos": true},
+  {"key": "rwc-hometown-parade", "url": "https://www.upbeatparades.com/parade-dates-and-entry-applications/redwood-city-hometown-holidays-parade"},
+  {"key": "hmb-lighted-boats-vhmb", "url": "https://www.visithalfmoonbay.org/events/harbor-boat-lighting"},
+  {"key": "mp-library-makes-ev", "url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Events/Events-for-children/20261212-Library-Makes-Mini-Electric-Vehicles"},
+  {"key": "ramon-moreno-nutcracker", "url": "https://www.ramonmorenoballet.com/nutcracker"},
+  {"key": "dance-connection-nutcracker", "url": "https://danceconnectionpaloalto.com/"},
+  {"key": "western-ballet-nutcracker", "url": "https://westernballet.org/"},
+  {"key": "ofjcc-maccabeats", "url": "https://paloaltojcc.org/event-detail/es_2316459/"},
+  {"key": "dickens-fair", "url": "https://dickensfair.com/tickets/"},
+  {"key": "filoli-holidays", "url": "https://filoli.org/holidays/"},
+  {"key": "pa-phil-sounds-of-season", "url": "https://paphil.org/performances/2026/12/12/sounds-of-the-season"},
+  {"key": "hillbarn-school-of-rock", "url": "https://hillbarntheatre.org/school-of-rock/"},
+  {"key": "mp-winter-enrollment", "url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Activity-guide"},
+  {"key": "hiller-winter-camp", "url": "https://www.hiller.org/aviation-camp/"},
+  {"key": "curiodyssey-winter-camp", "url": "https://curiodyssey.org/learn-explore/school-breaks/winter-break-camps/"},
+  {"key": "badm-noon-years-eve", "url": "https://bayareadiscoverymuseum.org/events/noon-years-eve/"},
+  {"key": "mp-popcorn-pajamas", "url": "https://www.menlopark.gov/Citywide-calendar/Community-events/20261218-Popcorn-and-Pajamas"},
+  {"key": "stanford-theatre-holidays", "url": "https://stanfordtheatre.org/calendars/Happy%20Holidays%202026.html"},
+  {"key": "pbt-full-nutcracker", "url": "https://peninsulaballetarts.org/"}
+ ]
+}

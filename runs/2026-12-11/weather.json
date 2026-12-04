@@ -1,0 +1,22 @@
+{
+ "friday": "2026-12-11",
+ "fetched": "2026-12-04",
+ "days": [
+  {
+   "label": "Friday",
+   "date": "2026-12-11",
+   "source": "unavailable"
+  },
+  {
+   "label": "Saturday",
+   "date": "2026-12-12",
+   "source": "unavailable"
+  },
+  {
+   "label": "Sunday",
+   "date": "2026-12-13",
+   "source": "unavailable"
+  }
+ ],
+ "line": "**[Weather unavailable. It refreshes every morning; check before sending.]**"
+}
