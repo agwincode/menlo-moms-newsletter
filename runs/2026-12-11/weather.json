@@ -5,18 +5,27 @@
   {
    "label": "Friday",
    "date": "2026-12-11",
-   "source": "unavailable"
+   "source": "open-meteo (early)",
+   "high": 55,
+   "low": 48,
+   "condition": "cloudy"
   },
   {
    "label": "Saturday",
    "date": "2026-12-12",
-   "source": "unavailable"
+   "source": "open-meteo (early)",
+   "high": 54,
+   "low": 44,
+   "condition": "cloudy"
   },
   {
    "label": "Sunday",
    "date": "2026-12-13",
-   "source": "unavailable"
+   "source": "open-meteo (early)",
+   "high": 59,
+   "low": 44,
+   "condition": "cloudy"
   }
  ],
- "line": "**[Weather unavailable. It refreshes every morning; check before sending.]**"
+ "line": "Forecast: Friday cloudy (55\u00b0F), Saturday cloudy (54\u00b0F), Sunday cloudy (59\u00b0F)."
 }
