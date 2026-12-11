@@ -82,3 +82,22 @@ standing rule, move it into RULES.md or STYLE.md.
   before sending" so it gets refreshed or reworded before it sends.
 - No Nov 13-15 issue exists in Gmail, so that weekend's lineup (Filoli Holidays, IlluminOdyssey, San Mateo on Ice)
   may never have reached readers. Don't treat items from an unsent issue as already covered.
+
+## 2026-12-11 issue (sent Thu Dec 10) vs. drafts/2026-12-11.md
+- She cut the closing "why we'd go" line from almost every card ("Make a night of it on the harbor," "Bring your own
+  camera and get the holiday card photo done before lunch," "Come for the afternoon and stay for the lights," the Guild's
+  "exactly the mashup a Menlo Park holiday needed" and its 5 PM family-show sentence). Cards ran as the facts plus one
+  short line of what's happening. Write cards that way and skip the closer.
+- Where a card was vague, she replaced it with the organizer's concrete program: Hometown Holidays became Santa's
+  Village (crafts, cookie decorating, Mrs. Claus storytime), Santa photos in the History Museum's old Courtroom A, and
+  kid-run shops in the Fox Theatre lobby 10-1. Pull the specific activities off the organizer page into the card.
+- She filled the Cost lines we left out when a press roundup said free ("Free; rides are ticketed," Lighted Boat
+  "Free") and added the street address we only had from Palo Alto Online (300 Homer Ave). Give those secondary-source
+  facts in "Check before sending" so she can drop them in; keep leaving them out of the card itself.
+- She dropped a "Heads up" based on a prior year (Charlie Brown "sold out in 2024"). A tip must be about this year.
+- This Weekend went from 7 lines to 4: she cut lines missing a venue or price (Dance Connection), a library puppet
+  show, a multi-week run far from home (School of Rock, Foster City) and the Dickens Fair (Daly City). She added
+  Peninsula Youth Theatre's "The Night Before Christmas" (Mountain View, $20-$26). Out-of-area venues and items with
+  gaps lose to a short, complete list.
+- She dropped Don't Miss (Menlo Park winter classes), Noon Year's Eve in Sausalito and the Next Weekend paragraph, and
+  moved CuriOdyssey camp into On the Horizon. The forecast line didn't run either. A December issue runs short.
