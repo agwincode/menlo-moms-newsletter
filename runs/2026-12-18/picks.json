@@ -1,0 +1,29 @@
+{
+ "events": [
+  {"key": "mp-popcorn-pajamas", "url": "https://www.menlopark.gov/Citywide-calendar/Community-events/20261218-Popcorn-and-Pajamas", "photos": true},
+  {"key": "el-granada-winter-festival", "url": "https://granada.ca.gov/2026-12-19-el-granada-winter-festival", "photos": true},
+  {"key": "el-granada-winter-festival-sd", "url": "https://granada.specialdistrict.org/2026-12-19-el-granada-winter-festival"},
+  {"key": "pba-nutcracker", "url": "https://peninsulaballetarts.org/", "photos": true},
+  {"key": "fox-hip-hop-nutcracker", "url": "https://foxrwc.showare.com/eventperformances.asp?evt=423", "photos": true},
+  {"key": "pact-gingerbread-man", "url": "https://www.paloalto.gov/Events-Directory/Community-Services/Playhouse-Series-The-Gingerbread-Man", "photos": true},
+  {"key": "pact-gingerbread-tickets", "url": "https://pact.showare.com/ordertickets.asp?p=164"},
+  {"key": "pa-yalda-night", "url": "https://www.paloalto.gov/Events-Directory/Library/Celebrating-Yalda-Night", "photos": true},
+  {"key": "stanford-park-santa", "url": "https://www.stanfordparkhotel.com/holidays-at-the-park/", "photos": true},
+  {"key": "baylug-moah", "url": "https://baylug.org/holiday-show/", "photos": true},
+  {"key": "christmas-tree-lane", "url": "https://christmastreelanepaloalto.org/", "photos": true},
+  {"key": "rwc-light-show", "url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/92129/452?curm=1&cury=2026", "photos": true},
+  {"key": "pact-frog-and-toad", "url": "https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Childrens-Theatre/Productions/Main-Stage-Productions"},
+  {"key": "bayer-snow-queen", "url": "https://www.bayerballet.com/onstage"},
+  {"key": "woodside-village-band", "url": "http://www.windband.org/woodside/"},
+  {"key": "dickens-fair", "url": "https://dickensfair.com/tickets/"},
+  {"key": "filoli-holidays", "url": "https://filoli.org/holidays/"},
+  {"key": "illuminodyssey", "url": "https://curiodyssey.org/illuminodyssey10"},
+  {"key": "stanford-theatre-holidays", "url": "https://stanfordtheatre.org/calendars/Happy%20Holidays%202026.html"},
+  {"key": "hillbarn-school-of-rock", "url": "https://hillbarntheatre.org/school-of-rock/"},
+  {"key": "coastal-rep-christmas-carol", "url": "https://www.visithalfmoonbay.org/events/a-christmas-carol-the-musical/"},
+  {"key": "mp-swim-lessons", "url": "https://menlopark.gov/Government/Departments/Library-and-Community-Services/Recreation-and-sports/Aquatics"},
+  {"key": "mp-winter-reads", "url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Activity-guide"},
+  {"key": "pa-noon-years-eve", "url": "https://www.paloalto.gov/Events-Directory/Library/Noon-Years-Eve-Celebration"},
+  {"key": "pa-lunar-new-year", "url": "https://www.paloalto.gov/Events-Directory/Library/Lunar-New-Year-Celebration"}
+ ]
+}
