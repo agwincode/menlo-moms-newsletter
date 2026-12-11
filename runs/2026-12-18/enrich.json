@@ -1,0 +1,1228 @@
+{
+ "mp-popcorn-pajamas": {
+  "url": "https://www.menlopark.gov/Citywide-calendar/Community-events/20261218-Popcorn-and-Pajamas",
+  "final_url": "https://www.menlopark.gov/Citywide-calendar/Community-events/20261218-Popcorn-and-Pajamas",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Popcorn and Pajamas",
+  "og_image": "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/events/kids-watching-spooky-movie-outside.jpg?w=1200",
+  "image_candidates": [
+   "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/events/kids-watching-spooky-movie-outside.jpg?dimension=pageimagefullwidth&w=1140",
+   "https://maps.gstatic.com/mapfiles/api-3/images/spotlight-poi3.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2631!3i6350!4i256!2m3!1e0!2sm!3i806573650!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyADLMIJDbHBP8BF11Ml_vI7wNUzGDpW7lE&token=72474",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2632!3i6349!4i256!2m3!1e0!2sm!3i806573650!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyADLMIJDbHBP8BF11Ml_vI7wNUzGDpW7lE&token=121549",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2630!3i6350!4i256!2m3!1e0!2sm!3i806573650!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyADLMIJDbHBP8BF11Ml_vI7wNUzGDpW7lE&token=15032"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "free"
+  ],
+  "dates": [
+   "Friday, December 18, 2026"
+  ],
+  "text": "Home\n/\nCitywide calendar\n/\nPopcorn and Pajamas\nPopcorn and Pajamas\nNext date: Friday, December 18, 2026 | 05:30 PM \n to 07:30 PM\nJoin us to celebrate the holidays with a cozy, magical night in Whoville at Popcorn and Pajamas.\nWear your favorite holiday pajamas, bring a blanket and pillow, and enjoy a festive evening of popcorn, hot cocoa, crafts, and family fun at a special screening of \nThe Grinch\n!\nWhen\n Friday, December 18, 2026 | 05:30 PM \n - 07:30 PM\nLocation\nInside the Event Hall\nBelle Haven Community Campus, 100 Terminal Ave, Menlo Park, CA, 94025, \nView map\nSkip to below map\n 37.4789018,-122.168162\n 100 Terminal Ave ,\n Menlo Park, CA 94025\nBelle Haven Community Campus\n 100 Terminal Ave ,\n Menlo Park, CA 94025\n Popcorn and Pajamas\nGoogle Map instructions\nPress arrow keys to pan\nPress plus or minus keys to zoom\nShortcut keys\nPress M for roadmap view\nPress S for satellite view\nPress H for hybrid view\nPress T for terrain view\n←\nMove left\n→\nMove right\n↑\nMove up\n↓\nMove down\n+\nZoom in\n-\nZoom out\nHome\nJump left by 75%\nEnd\nJump right by 75%\nPage Up\nJump up by 75%\nPage Down\nJump down by 75%\nKeyboard shortcuts\nMap Data\nMap data ©2026 Google\nMap data ©2026 Google\n500 m \nClick to toggle between metric and imperial units\nTerms\nReport a map error\nSkip to above map\nAdd to calendar\nFields marked as 'Required' must be completed\nEmail\n*\n(Required)\nEnter your email address or your friend's email addresses all separated by commas.\nEnter emails\nMore details\n Cost\nFree\n Contact us\nNatalya Jones\nLibrary and Community Services Manager\nEmail\n650-330-2271\nTagged as:\nCommunity events\nEvents for families\nEvents for teens\nEvents for children\nEvents for adults\nShare\nFacebook\nX\nEmail\nPrint\nLinkedIn\nBack to top",
+  "error": "",
+  "photos": [
+   {
+    "file": "images/mp-popcorn-pajamas/1.jpg",
+    "kind": "image on page",
+    "source": "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/events/kids-watching-spooky-movie-outside.jpg?dimension=pageimagefullwidth&w=1140",
+    "w": 713,
+    "h": 401
+   },
+   {
+    "file": "images/mp-popcorn-pajamas/2.jpg",
+    "kind": "top of page",
+    "source": "https://www.menlopark.gov/Citywide-calendar/Community-events/20261218-Popcorn-and-Pajamas",
+    "w": 1200,
+    "h": 750
+   }
+  ]
+ },
+ "el-granada-winter-festival": {
+  "url": "https://granada.ca.gov/2026-12-19-el-granada-winter-festival",
+  "final_url": "https://granada.ca.gov/2026-12-19-el-granada-winter-festival",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "El Granada Winter Festival",
+  "og_image": "https://streamline.imgix.net/bcc0d7c8-cb71-4dd7-8875-4cdf81cdfd3a/a2ba5ff8-1b1a-4443-88dd-e6b893e0e0f2/11%E2%80%9D%20x%2017%E2%80%9D%20poster.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a57bb4d92e0d65013adcc0ed2cdce51f",
+  "image_candidates": [
+   "https://streamline.imgix.net/bcc0d7c8-cb71-4dd7-8875-4cdf81cdfd3a/a2ba5ff8-1b1a-4443-88dd-e6b893e0e0f2/11%E2%80%9D%20x%2017%E2%80%9D%20poster.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a57bb4d92e0d65013adcc0ed2cdce51f"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "free"
+  ],
+  "dates": [
+   "Dec\n19\n2026",
+   "Saturday, December 19, 2026"
+  ],
+  "text": "This item appears on\nUpcoming Events - See What's New!\nHomepage\nDec\n19\n2026\n10 AM\nEl Granada Winter Festival\nCelebrate the Season with Your Coastside Community!\nJoin us for the El Granada Winter Festival, a festive, family-friendly community celebration featuring local artisans, delicious food, live music, and holiday activities for all ages.\nSaturday, December 19, 2026\n10 AM – 6 PM\nFREE ADMISSION \n480 Ave Alhambra, El Granada\nFestival Highlights\nArtisan craft market featuring local artisan vendors\nFood trucks and delicious local eats\nLive music\nVisits and photos with Santa\nFace painting from 1:30–4:30 PM\nChildren's activities\nHMB Library crafts and freebies \nCommunity Tree Lighting & Caroling – 5 PM\nGather with friends, family, and neighbors as we light our community holiday tree and celebrate the season together with holiday caroling!\nHelp Us Keep Our Festival Plastic-Free\nWe encourage attendees to bring reusable bags, water bottles, and utensils to help reduce waste during our celebration.\nWe look forward to celebrating with our Coastside community!\nBrought to you by Granada Community Services District, Coastside Buzz, and the Coastside Chamber.",
+  "error": "",
+  "photos": [
+   {
+    "file": "images/el-granada-winter-festival/1.jpg",
+    "kind": "share image",
+    "source": "https://streamline.imgix.net/bcc0d7c8-cb71-4dd7-8875-4cdf81cdfd3a/a2ba5ff8-1b1a-4443-88dd-e6b893e0e0f2/11%E2%80%9D%20x%2017%E2%80%9D%20poster.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a57bb4d92e0d65013adcc0ed2cdce51f",
+    "w": 776,
+    "h": 1200
+   },
+   {
+    "file": "images/el-granada-winter-festival/2.jpg",
+    "kind": "image on page",
+    "source": "https://streamline.imgix.net/bcc0d7c8-cb71-4dd7-8875-4cdf81cdfd3a/a2ba5ff8-1b1a-4443-88dd-e6b893e0e0f2/11%E2%80%9D%20x%2017%E2%80%9D%20poster.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a57bb4d92e0d65013adcc0ed2cdce51f",
+    "w": 523,
+    "h": 808
+   },
+   {
+    "file": "images/el-granada-winter-festival/3.jpg",
+    "kind": "top of page",
+    "source": "https://granada.ca.gov/2026-12-19-el-granada-winter-festival",
+    "w": 1200,
+    "h": 750
+   }
+  ]
+ },
+ "el-granada-winter-festival-sd": {
+  "url": "https://granada.specialdistrict.org/2026-12-19-el-granada-winter-festival",
+  "final_url": "https://granada.specialdistrict.org/2026-12-19-el-granada-winter-festival",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "El Granada Winter Festival",
+  "og_image": "https://streamline.imgix.net/bcc0d7c8-cb71-4dd7-8875-4cdf81cdfd3a/a2ba5ff8-1b1a-4443-88dd-e6b893e0e0f2/11%E2%80%9D%20x%2017%E2%80%9D%20poster.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a57bb4d92e0d65013adcc0ed2cdce51f",
+  "image_candidates": [
+   "https://streamline.imgix.net/bcc0d7c8-cb71-4dd7-8875-4cdf81cdfd3a/a2ba5ff8-1b1a-4443-88dd-e6b893e0e0f2/11%E2%80%9D%20x%2017%E2%80%9D%20poster.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a57bb4d92e0d65013adcc0ed2cdce51f"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "free"
+  ],
+  "dates": [
+   "Dec\n19\n2026",
+   "Saturday, December 19, 2026"
+  ],
+  "text": "This item appears on\nUpcoming Events - See What's New!\nHomepage\nDec\n19\n2026\n10 AM\nEl Granada Winter Festival\nCelebrate the Season with Your Coastside Community!\nJoin us for the El Granada Winter Festival, a festive, family-friendly community celebration featuring local artisans, delicious food, live music, and holiday activities for all ages.\nSaturday, December 19, 2026\n10 AM – 6 PM\nFREE ADMISSION \n480 Ave Alhambra, El Granada\nFestival Highlights\nArtisan craft market featuring local artisan vendors\nFood trucks and delicious local eats\nLive music\nVisits and photos with Santa\nFace painting from 1:30–4:30 PM\nChildren's activities\nHMB Library crafts and freebies \nCommunity Tree Lighting & Caroling – 5 PM\nGather with friends, family, and neighbors as we light our community holiday tree and celebrate the season together with holiday caroling!\nHelp Us Keep Our Festival Plastic-Free\nWe encourage attendees to bring reusable bags, water bottles, and utensils to help reduce waste during our celebration.\nWe look forward to celebrating with our Coastside community!\nBrought to you by Granada Community Services District, Coastside Buzz, and the Coastside Chamber.",
+  "error": "",
+  "photos": []
+ },
+ "pba-nutcracker": {
+  "url": "https://peninsulaballetarts.org/",
+  "final_url": "",
+  "status": "error",
+  "method": "browser",
+  "attempts": [
+   "direct:error:ConnectionError: ('Connection aborted.', RemoteDisconnected(",
+   "browser:error:Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://p"
+  ],
+  "http": null,
+  "title": "",
+  "og_image": "",
+  "image_candidates": [],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [],
+  "text": "",
+  "error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://peninsulaballetarts.org/\nCall log:\n  - navigating to \"https://peninsulaballetarts.org/\", waiting until \"commit\"\n",
+  "photos": []
+ },
+ "fox-hip-hop-nutcracker": {
+  "url": "https://foxrwc.showare.com/eventperformances.asp?evt=423",
+  "final_url": "https://foxrwc.showare.com/eventperformances.asp?evt=423",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Tickets | Bay Area Hip~Hop Nutcracker | Fox Theatre Redwood City",
+  "og_image": "https://foxrwc.showare.com/uplimage/hiphopimage.jpg",
+  "image_candidates": [
+   "https://foxrwc.showare.com/uplimage/hiphopimage.jpg"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [
+   "Saturday, December 19, 2026",
+   "Sunday, December 20, 2026"
+  ],
+  "text": "Bay Area Hip~Hop Nutcracker\nSelect Dates\nPrevious Month\nLoading...\nNext Month\nSu\nMo\nTu\nWe\nTh\nFr\nSa\nLoading...\nGo to previous month\nGo to next month\nLoading...\nBay Area Hip~Hop Nutcracker\nmore info\nSaturday, December 19, 2026\n2:00 PM\nFox Theatre\nRedwood City,\nCA\nBuy Tickets\nBay Area Hip~Hop Nutcracker\nmore info\nSaturday, December 19, 2026\n7:00 PM\nFox Theatre\nRedwood City,\nCA\nBuy Tickets\nBay Area Hip~Hop Nutcracker\nmore info\nSunday, December 20, 2026\n2:00 PM\nFox Theatre\nRedwood City,\nCA\nBuy Tickets\n Celebrate the 10th Anniversary of Stuck Sanders’ Bay Area Hip~Hop Nutcracker, a high-energy holiday tradition that puts a fresh, electrifying spin on the beloved classic. \nTelling the timeless Nutcracker story with dynamic hip-hop and contempory choreography, plus the unforgettable Tchaikovsky score to modern beats, this production features more than 30 talented performers, the best of the best Bay Area Hip~Hoppers. It’s a dazzling celebration of dance, creativity, and holiday spirit for audiences of all ages \nJoin us where it all started, at the historic Fox Theatre. These shows sell out every year. Best seats sell first-- order now! For more information visit Bay Area Hip~Hop productions at BAHHP.org\nNO REFUNDS OR EXCHANGES ALL SALES ARE FINAL\nFirst Show\nDOORS OPEN AT 1:00 PM SHOW STARTS AT 2:00 PM\nSecond show\nDOORS OPEN AT 6:00 PM SHOW STARTS AT 7:00 PM\nFox Theatre tickets are non-transferable, and we reserve the right to revoke tickets sold to an unauthorized broker or reseller. A customer who has purchased a ticket from an unauthorized broker or reseller will not be admitted into the theatre.\nIf you are unable to attend the performance, please contact us directly to help you resell your tickets at face value or consider purchasing ticket insurance through\nFanshield at checkout\nPLEASE NOTE: THE HISTORIC FOX THEATRE DOES NOT HAVE AN ELEVATOR ON THE PREMISES",
+  "error": "",
+  "photos": [
+   {
+    "file": "images/fox-hip-hop-nutcracker/1.jpg",
+    "kind": "share image",
+    "source": "https://foxrwc.showare.com/uplimage/hiphopimage.jpg",
+    "w": 600,
+    "h": 400
+   },
+   {
+    "file": "images/fox-hip-hop-nutcracker/2.jpg",
+    "kind": "image on page",
+    "source": "https://foxrwc.showare.com/uplimage/SugarPlum.jpg",
+    "w": 800,
+    "h": 1200
+   },
+   {
+    "file": "images/fox-hip-hop-nutcracker/3.jpg",
+    "kind": "top of page",
+    "source": "https://foxrwc.showare.com/eventperformances.asp?evt=423",
+    "w": 1200,
+    "h": 750
+   }
+  ]
+ },
+ "pact-gingerbread-man": {
+  "url": "https://www.paloalto.gov/Events-Directory/Community-Services/Playhouse-Series-The-Gingerbread-Man",
+  "final_url": "https://www.paloalto.gov/Events-Directory/Community-Services/Playhouse-Series-Snow-White",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Playhouse Series: Snow White",
+  "og_image": "https://www.paloalto.gov/files/assets/public/v/1/community-services/childrens-theatre/production-pictures/111playhouse-web-poster.png?w=1200",
+  "image_candidates": [
+   "https://www.paloalto.gov/files/assets/public/v/1/community-services/childrens-theatre/production-pictures/111playhouse-web-poster.png?dimension=pageimagefullwidth&w=1140",
+   "https://maps.gstatic.com/mapfiles/api-3/images/spotlight-poi3.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2634!3i6352!4i256!2m3!1e0!2sm!3i806573614!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=55621",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2632!3i6351!4i256!2m3!1e0!2sm!3i806573650!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=65634",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2633!3i6351!4i256!2m3!1e0!2sm!3i806573650!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=123076"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "$20"
+  ],
+  "dates": [
+   "Saturday, January 23, 2027",
+   "Sunday, January 24, 2027",
+   "January 23, 2027",
+   "January 24, 2027"
+  ],
+  "text": "Home\n/\nPlayhouse Series: Snow White\nPlayhouse Series: Snow White\nNext date: Saturday, January 23, 2027 | 10:00 AM \n to 11:00 AM\nB\nased on the 1875 St. Nicholas Folktale | \nBonus Monday Performances!\nWith very simple sets and costumes, and lots of opportunities to get up and wiggle, this story-teller style theatre is perfect for young audience members, suggested ages two to six years old. Performances are approximately 55 minutes in length, at 10 a.m. and 12 p.m. on Saturdays and Sundays. \nPurchase Tickets\nWhen\n Saturday, January 23, 2027 | 10:00 AM \n - 11:00 AM\n Saturday, January 23, 2027 | 12:00 PM \n - 01:00 PM\n Sunday, January 24, 2027 | 10:00 AM \n - 11:00 AM\n Sunday, January 24, 2027 | 12:00 PM \n - 01:00 PM\n Sunday, January 24, 2027 | 02:00 PM \n - 03:00 PM\nLocation\nPalo Alto Children's Theatre, 1305 Middlefield Road, Palo Alto, CA, 94301, \nView Map\nSkip to below map\n 37.444752,-122.145844\n 1305 Middlefield Road ,\n Palo Alto, CA 94301\nPalo Alto Children's Theatre\n 1305 Middlefield Road ,\n Palo Alto, CA 94301\n Playhouse Series: Snow White\nGoogle Map Instructions\nPress arrow keys to pan\nPress plus or minus keys to zoom\nShortcut keys\nPress M for roadmap view\nPress S for satellite view\nPress H for hybrid view\nPress T for terrain view\n←\nMove left\n→\nMove right\n↑\nMove up\n↓\nMove down\n+\nZoom in\n-\nZoom out\nHome\nJump left by 75%\nEnd\nJump right by 75%\nPage Up\nJump up by 75%\nPage Down\nJump down by 75%\nKeyboard shortcuts\nMap Data\nMap data ©2026 Google\nMap data ©2026 Google\n500 m \nClick to toggle between metric and imperial units\nTerms\nReport a map error\nSkip to above map\nAdd to Calendar\nFields marked as 'Required' must be completed\nEmail Address\n*\n(Required)\nEnter your email address or your friend's email addresses all separated by commas.\nEnter emails\nInvitation Date\n*\n(Required)\nThis event occurs over multiple dates. Please select which date you want an invite for.\nSelect dates\nJanuary 23, 2027 | 10:00 AM to 11:00 AM\nJanuary 23, 2027 | 12:00 PM to 01:00 PM\nJanuary 24, 2027 | 10:00 AM to 11:00 AM\nJanuary 24, 2027 | 12:00 PM to 01:00 PM\nJanuary 24, 2027 | 02:00 PM to 03:00 PM\nEvent Snapshot\n Cost\n$20\nRelated Information\nPlayhouse Productions\nTagged as:\nCommunity Events\nBack to top",
+  "error": "",
+  "photos": [
+   {
+    "file": "images/pact-gingerbread-man/1.jpg",
+    "kind": "image on page",
+    "source": "https://www.paloalto.gov/files/assets/public/v/1/community-services/childrens-theatre/production-pictures/111playhouse-web-poster.png?dimension=pageimagefullwidth&w=1140",
+    "w": 713,
+    "h": 353
+   },
+   {
+    "file": "images/pact-gingerbread-man/2.jpg",
+    "kind": "top of page",
+    "source": "https://www.paloalto.gov/Events-Directory/Community-Services/Playhouse-Series-Snow-White",
+    "w": 1200,
+    "h": 750
+   }
+  ]
+ },
+ "pact-gingerbread-tickets": {
+  "url": "https://pact.showare.com/ordertickets.asp?p=164",
+  "final_url": "https://pact.showare.com/eventperformances.asp?evt=31",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "browser:thin:200"
+  ],
+  "http": 200,
+  "title": "Tickets | Playhouse Series: Gingerbread Man | Palo Alto Childrens Theatre",
+  "og_image": "",
+  "image_candidates": [],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [],
+  "text": "Playhouse Series: Gingerbread Man\nSelect Dates\nPrevious Month\nLoading...\nNext Month\nSu\nMo\nTu\nWe\nTh\nFr\nSa\nLoading...\nGo to previous month\nGo to next month\nLoading...\n(no performances)\n With very simple sets, costumes, and lots of opportunities to get up and wiggle, this story-teller style theatre is perfect for young audience members, suggested ages two to six years old and their families.\nPerformances are approximately 55 minutes in length, Saturdays and Sundays at 10 a.m. and noon. Performances are held indoors. All attendees of all ages must have a ticket.",
+  "error": "",
+  "photos": []
+ },
+ "pa-yalda-night": {
+  "url": "https://www.paloalto.gov/Events-Directory/Library/Celebrating-Yalda-Night",
+  "final_url": "https://www.paloalto.gov/Events-Directory/Library/Celebrating-Yalda-Night",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Celebrating Yalda Night",
+  "og_image": "https://www.paloalto.gov/files/assets/public/v/1/library/events/yalda.png?w=1200",
+  "image_candidates": [
+   "https://www.paloalto.gov/files/assets/public/v/1/library/events/yalda.png?dimension=pageimage&w=480",
+   "https://maps.gstatic.com/mapfiles/api-3/images/spotlight-poi3.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2633!3i6352!4i256!2m3!1e0!2sm!3i806573614!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=129250",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2632!3i6352!4i256!2m3!1e0!2sm!3i806573650!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=113114",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2632!3i6351!4i256!2m3!1e0!2sm!3i806573650!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=65634"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "free"
+  ],
+  "dates": [
+   "Saturday, December 19, 2026"
+  ],
+  "text": "Home\n/\nCelebrating Yalda Night\nCelebrating Yalda Night\nNext date: Saturday, December 19, 2026 | 03:30 PM \n to 05:30 PM\nJoin us for a special Yalda Night celebration with children’s author Anahita Tamaddon and a reading of her book, \nYalda Night\n! Yalda, the longest night of the year, is a joyful celebration of family, storytelling, and togetherness as we welcome the arrival of winter. Children ages three and up, along with their adult caregivers, are invited to participate. \nبرای جشن ویژه‌ی شب یلدا همراه با نویسنده‌ی کتاب‌های کودک، آناهیتا تمدن، به ما بپیوندیددر این برنامه با زیبایی‌های این سنت دیرینه‌ی ایرانی از طریق قصه‌ای با حال‌وهوای یلدا، موسیقی و ساخت کاردستی کاغذی با الهام از یکی از نمادهای دوست‌داشتنی یلدا آشنا خواهیم شد.شب یلدا، بلندترین شب سال، فرصتی برای جشن گرفتن در کنار خانواده و عزیزان، قصه‌گویی و با هم بودن و همچنین خوشامدگویی به فصل زمستان است.تمام وسایل مورد نیاز برای ساخت کاردستی فراهم خواهد بود.\nLearn More\nWhen\n Saturday, December 19, 2026 | 03:30 PM \n - 05:30 PM\nLocation\nChildren's Library, 1276 Harriet Street, Palo Alto, CA, 94301, \nView Map\nSkip to below map\n 37.4447937,-122.1451991\n 1276 Harriet Street ,\n Palo Alto, CA 94301\nChildren's Library\n 1276 Harriet Street ,\n Palo Alto, CA 94301\n Celebrating Yalda Night\nGoogle Map Instructions\nPress arrow keys to pan\nPress plus or minus keys to zoom\nShortcut keys\nPress M for roadmap view\nPress S for satellite view\nPress H for hybrid view\nPress T for terrain view\n←\nMove left\n→\nMove right\n↑\nMove up\n↓\nMove down\n+\nZoom in\n-\nZoom out\nHome\nJump left by 75%\nEnd\nJump right by 75%\nPage Up\nJump up by 75%\nPage Down\nJump down by 75%\nKeyboard shortcuts\nMap Data\nMap data ©2026 Google\nMap data ©2026 Google\n500 m \nClick to toggle between metric and imperial units\nTerms\nReport a map error\nSkip to above map\nAdd to Calendar\nFields marked as 'Required' must be completed\nEmail Address\n*\n(Required)\nEnter your email address or your friend's email addresses all separated by commas.\nEnter emails\n Event Snapshot\n Cost\nFree\nContact\nVida Soleimannejad\nvida.soleimannejad@paloalto.gov\nTagged as:\nCommunity Events\nBack to top",
+  "error": "",
+  "photos": [
+   {
+    "file": "images/pa-yalda-night/1.jpg",
+    "kind": "top of page",
+    "source": "https://www.paloalto.gov/Events-Directory/Library/Celebrating-Yalda-Night",
+    "w": 1200,
+    "h": 750
+   }
+  ]
+ },
+ "stanford-park-santa": {
+  "url": "https://www.stanfordparkhotel.com/holidays-at-the-park/",
+  "final_url": "https://www.stanfordparkhotel.com/holidays-at-the-park/",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "Holidays at The Park | The Stanford Park Hotel",
+  "og_image": "https://www.stanfordparkhotel.com/media/1xgnelfp/stanford-park-horizontal-logo-white.png",
+  "image_candidates": [
+   "https://www.stanfordparkhotel.com/media/hqqlb25n/stanford-park-monogram-dark-palm-green-rgb-png.png",
+   "https://www.stanfordparkhotel.com/media/vambrw3w/festive_living_room_with_fireplace.jpeg?width=2000&height=1500&quality=80&v=1dd416642744a50",
+   "https://www.stanfordparkhotel.com/media/c3rp0523/santa.png?width=960&height=1280&quality=80&v=1dd7b852cc7a090",
+   "https://www.stanfordparkhotel.com/media/ly5h4xah/bartender_garnishing_a_cocktail.jpg?width=700&height=933&quality=80&v=1dd41fd5a0f5af0",
+   "https://www.stanfordparkhotel.com/media/a5ibgqpm/cozy_restaurant_with_fireplace.jpg?rxy=0.3726767387641097,0.47496958848155135&width=700&height=933&quality=80&v=1dd6ba2ace4c250"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [
+   "December 5",
+   "December 12",
+   "December 13",
+   "December 19",
+   "December 24"
+  ],
+  "text": "Holidays at The Park\n'Tis the season\nCelebrate the season of wonder at The Stanford Park, where festive traditions and holiday cheer await around every corner. We’ve decked the halls with a towering Christmas tree, a charming winter wonderland scene, and festive décor throughout the hotel, creating picture-perfect moments for guests of all ages.\nSavor seasonal dishes and craft cocktails at Menlo Tavern, gather around the firepits for s’mores, and make time for some holiday indulgence. Add a little magic to your weekend with a visit to meet Santa and Mrs. Claus, or stop by the Magic Mailbox to send your Christmas wishes straight to the North Pole. Whether you're making family memories or simply soaking in the spirit of the season, there's something special waiting for you at The Park.\nFestive fun for everyone\nVisit with Santa\nSanta and Mrs. Claus are checking in for a holiday getaway at their home away from the North Pole! Bring the family to meet them and take photos on the following dates:\nDecember 5 & 6 | 11am to 3pm\nDecember 12 | 11am to 3pm\nDecember 13 | 11am to 1pm\nDecember 19 & 20 | 11am to 3pm\nDecember 24 | 10am to 2pm\nDon't fret if you miss the big guy's visit - you can stop by the magical mailbox in our lobby to send your Christmas list directly to the North Pole!\nSpot the Traveling Elf\nWhile you're here, keep an eye out for our traveling elf! She has checked in for the holiday season and has gifts to share with those lucky enough to spot her. If you see the elf, stop by the front desk to get a fun holiday themed gift. Check out our Instagram @stanfordparkhotel to learn more and join the fun.\nMenlo Tavern\nGet into the holiday spirit\nMake the most of the season with festive flavors and spectacular sips at Menlo Tavern. Join us for dinner specials every Friday through Sunday evening, discover our new winter craft cocktails, or stop by for Tavern Time daily from 3pm to 5pm. We'll also feature special menus for Christmas Eve, Christmas and New Year's Eve, so make your reservations early for your holiday celebration. \nView Menus",
+  "error": "",
+  "photos": [
+   {
+    "file": "images/stanford-park-santa/1.jpg",
+    "kind": "image on page",
+    "source": "https://www.stanfordparkhotel.com/holidays-at-the-park/",
+    "w": 720,
+    "h": 754
+   },
+   {
+    "file": "images/stanford-park-santa/2.jpg",
+    "kind": "image on page",
+    "source": "https://www.stanfordparkhotel.com/media/c3rp0523/santa.png?width=960&height=1280&quality=80&v=1dd7b852cc7a090",
+    "w": 498,
+    "h": 688
+   },
+   {
+    "file": "images/stanford-park-santa/3.jpg",
+    "kind": "image on page",
+    "source": "https://www.stanfordparkhotel.com/holidays-at-the-park/",
+    "w": 473,
+    "h": 630
+   },
+   {
+    "file": "images/stanford-park-santa/4.jpg",
+    "kind": "top of page",
+    "source": "https://www.stanfordparkhotel.com/holidays-at-the-park/",
+    "w": 1200,
+    "h": 750
+   }
+  ]
+ },
+ "baylug-moah": {
+  "url": "https://baylug.org/holiday-show/",
+  "final_url": "https://baylug.org/holiday-show/",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "BayLUG 2026-2027 Holiday Show at MOAH – BayLUG",
+  "og_image": "",
+  "image_candidates": [
+   "https://baylug.org/wp-content/uploads/2023/12/IMG_2606-300x225.jpg",
+   "https://baylug.org/wp-content/uploads/2026/11/classic-space-2-300x300.jpeg",
+   "https://baylug.org/wp-content/uploads/2021/11/White-Space-2-6-1030x20.png",
+   "https://baylug.org/wp-content/uploads/2021/11/White-Space-2-7-1030x20.png",
+   "https://baylug.org/wp-content/uploads/2021/11/White-Space-2-9-1030x20.png"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [
+    "s the galaxy. When: Saturdays and Sundays 12/5/2026 until 1/9/2026 11:00 AM to 3:30 PM no reservation required. Where: Museum of American Heritage 351 Homer Avenue – Palo Alto, CA 94301 Street parkin"
+   ],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "$4",
+   "free"
+  ],
+  "dates": [],
+  "text": "Welcome to the 2026-2027 BayLUG Holiday Show at the Museum of American Heritage\nCome see this year’s LEGO® display built by BayLUG (the Bay Area LEGO® Users Group) and BayLTC (the Bay Area L-Gauge Train Club) at MOAH (the Museum of American Heritage). BayLUG members will be displaying a variety of custom creations including holiday trains, miniature cities, and more.\nThis year, BayLUG will be going Out of This World with a collaborative display across the galaxy.\nWhen:\nSaturdays and Sundays 12/5/2026 until 1/9/2026\n11:00 AM to 3:30 PM no reservation required.\nWhere:\n Museum of American Heritage\n351 Homer Avenue – Palo Alto, CA 94301\nStreet parking only.\nDisabled parking available; call 650.321.1004 in advance for accommodations\nGeneral Admission:\n $4 per person\nPay at the MOAH front desk via cash, paypal, or electronic means on their website: \nhttps://www.moah.org/baylug-lego-holidays\nChildren under 3, carried by an adult (one per adult), are free\nIncludes free admission to the Museum of American Heritage\nDonations are always appreciated!\nAs part of our mission to spread the love of LEGO across the bay, we donate sets to local children’s hospitals and hospices.\nDonations of cash, sets, or even loose LEGO pieces go towards this cause.  \nMiscellaneous Policies\nPlease do not lean on the plexiglass. We don’t want the plexiglass to break and destroy the displays or hurt someone.\nPhotographs and videos are allowed and encouraged while inside the exhibits.\nNo food or drink is permitted in the exhibits.\nNo strollers in the galleries.",
+  "error": "",
+  "photos": [
+   {
+    "file": "images/baylug-moah/1.jpg",
+    "kind": "image on page",
+    "source": "https://baylug.org/wp-content/uploads/2026/11/classic-space-2-705x705.jpeg",
+    "w": 466,
+    "h": 487
+   },
+   {
+    "file": "images/baylug-moah/2.jpg",
+    "kind": "image on page",
+    "source": "https://baylug.org/wp-content/uploads/2023/12/IMG_2606-705x529.jpg",
+    "w": 512,
+    "h": 385
+   },
+   {
+    "file": "images/baylug-moah/3.jpg",
+    "kind": "top of page",
+    "source": "https://baylug.org/holiday-show/",
+    "w": 1200,
+    "h": 750
+   }
+  ]
+ },
+ "christmas-tree-lane": {
+  "url": "https://christmastreelanepaloalto.org/",
+  "final_url": "https://christmastreelanepaloalto.org/",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "Christmas Tree Lane Palo Alto",
+  "og_image": "",
+  "image_candidates": [
+   "https://christmastreelanepaloalto.org/assets/home-0.jpg",
+   "https://christmastreelanepaloalto.org/assets/home-1.jpg",
+   "https://christmastreelanepaloalto.org/assets/home-2.jpg",
+   "https://christmastreelanepaloalto.org/assets/home-3.jpg",
+   "https://christmastreelanepaloalto.org/assets/home-4.jpg"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [
+   "Saturday, December 12",
+   "Thursday, December 31, 2026"
+  ],
+  "text": "It's ON!\nChristmas Tree Lane 2026\n1700-1800 Fulton Street, Palo Alto\nInformation\nFrom Saturday, December 12 through Thursday, December 31, 2026 (5 pm to 11 pm), the 1700 and 1800 blocks of Fulton Street in Palo Alto become Christmas \nTree Lane. This is the 86th annual neighborhood holiday celebration, which thousands attend each year. Drive or walk down Christmas Tree Lane from 5 pm to 11 pm to create lasting memories for the entire family.\nChristmas Tree Lane is located in the 1700 and 1800 blocks of Fulton Street in Palo Alto. Obtain driving directions \nhere.\nMore Information\nBeginnings\nChristmas Tree Lane, originally known as \"Christmas Fairyland Lane\", contributed 54 Christmas trees, each decked with 15 lights to be laced in parking areas on the blocks between 1700 and 1800 Fulton Street. Link to enlarged photo \nhere\nEditorial describingÂ the wonders of Christmas Tree Lane. Link to enlarged photo \nhere\nPhoto of the first decorated house on Christmas Tree Lane. Â Link to enlarged photo \nhere\nLearn More",
+  "error": "",
+  "photos": [
+   {
+    "file": "images/christmas-tree-lane/1.jpg",
+    "kind": "image on page",
+    "source": "https://christmastreelanepaloalto.org/assets/home-0.jpg",
+    "w": 1200,
+    "h": 537
+   },
+   {
+    "file": "images/christmas-tree-lane/2.jpg",
+    "kind": "image on page",
+    "source": "https://christmastreelanepaloalto.org/assets/home-1.jpg",
+    "w": 600,
+    "h": 505
+   },
+   {
+    "file": "images/christmas-tree-lane/3.jpg",
+    "kind": "image on page",
+    "source": "https://christmastreelanepaloalto.org/assets/home-2.jpg",
+    "w": 600,
+    "h": 505
+   },
+   {
+    "file": "images/christmas-tree-lane/4.jpg",
+    "kind": "top of page",
+    "source": "https://christmastreelanepaloalto.org/",
+    "w": 1200,
+    "h": 750
+   }
+  ]
+ },
+ "rwc-light-show": {
+  "url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/92129/452?curm=1&cury=2026",
+  "final_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/92129/452?curm=1&cury=2026",
+  "status": "blocked",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:blocked:403"
+  ],
+  "http": 403,
+  "title": "Access Denied",
+  "og_image": "",
+  "image_candidates": [],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [],
+  "text": "Access Denied\nYou don't have permission to access \"http://www.redwoodcity.org/Home/Components/Calendar/Event/92129/452?\" on this server.\nReference #18.536ccd17.1797019239.332df440\nhttps://errors.edgesuite.net/18.536ccd17.1797019239.332df440",
+  "error": "",
+  "photos": []
+ },
+ "pact-frog-and-toad": {
+  "url": "https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Childrens-Theatre/Productions/Main-Stage-Productions",
+  "final_url": "https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Childrens-Theatre/Productions/Main-Stage-Productions",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Main Stage Productions",
+  "og_image": "https://www.paloalto.gov/files/ocwebsite/Public/HeroImage/City%20of%20Palo%20Alto%20Logo%201152x260%20for%20Loom.png?w=1200",
+  "image_candidates": [
+   "https://www.paloalto.gov/files/ocwebsite/2da8e59b-fc00-424e-80e6-2c6f4cbf7ebe/pact_transparent_thumb_thumb.png?w=150",
+   "https://www.paloalto.gov/files/assets/public/v/1/community-services/childrens-theatre/production-pictures/frog-and-toad-student-art-web-poster.jpg",
+   "https://www.paloalto.gov/files/assets/public/v/1/community-services/childrens-theatre/production-pictures/three-little-pigs-web-poster.jpg",
+   "https://www.paloalto.gov/files/assets/public/v/1/community-services/childrens-theatre/production-pictures/seussical-web-poster.jpg",
+   "https://www.paloalto.gov/files/assets/public/v/1/community-services/childrens-theatre/production-pictures/highlights-opendoors.png?w=589&h=589"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [
+    "at check out and look for your assigned seats in the \"Best View\" area at the performance. Waitlists | Waitlists open one hour prior to the performance at the Box Office, IN PERSON only. W",
+    "and look for your assigned seats in the \"Best View\" area at the performance. Waitlists | Waitlists open one hour prior to the performance at the Box Office, IN PERSON only. We can never o",
+    "the Box Office, IN PERSON only. We can never offer guarantees, but the first folks on the waitlist are often able to purchase tickets! *************************************************** S"
+   ],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [
+   "December 3 – 20, 2026",
+   "Wednesday, \nDecember 9",
+   "January 27 – February 14, 2027",
+   "Wednesday, \nFebruary 3",
+   "April 29 – May 16, 2027",
+   "Wednesday, \nMay 5"
+  ],
+  "text": "Home\n/\nDepartments\n/\n Community Services\n/\n Arts & Sciences\n/\n Palo Alto Children's Theatre\n/\n Productions\n/\nMain Stage Productions\nChildren's Theatre\nMenu\nChildren’s Theatre Calendar\nProductions\nSub-menu\nMain Stage Productions\nPlayhouse Productions\nOutreach Productions\nSummer Hot Dog Productions\nAuditions\nSub-menu\nMain Stage and Summer Hot Dog Series Production Auditions\nPlayhouse Series Auditions\nField Trips\nRegister for Theatre Classes & Camps\nParticipate at the Children’s Theatre\nSub-menu\nTeen Artist Participants\nJoin the Backstage Crew\nSub-menu\nBackstage Crew Form\nBecome an Usher\nYouth Musicians\nWork With Us\nTeen Arts Council\nChildren's Theatre Staff\nParticipate in Ten Minute Play Contest\nSub-menu\nTen Minute Play Contest Form\nFriends of the Children's Theatre\nTwilight Concert Series\nDonate\nEducation Resources for the Classroom\nJoin our Mailing List\n In This Section\nChildren’s Theatre Calendar\nProductions\nMain Stage Productions\nPlayhouse Productions\nOutreach Productions\nSummer Hot Dog Productions\nAuditions\nField Trips\nRegister for Theatre Classes & Camps\nParticipate at the Children’s Theatre\nTeen Arts Council\nChildren's Theatre Staff\nParticipate in Ten Minute Play Contest\nFriends of the Children's Theatre\nTwilight Concert Series\nDonate\nEducation Resources for the Classroom\nJoin our Mailing List\nMain Stage Productions\nA Year with Frog and Toad\nPurchase Tickets\nBook and Lyrics by\n Willie Reale | \nMusic by\n Robert Reale | \nBased on the book by\n Arnold Lobel | \nDirected by \nJudge Luckey \nDecember 3 – 20, 2026\nBased on Arnold Lobel's well-loved books, this whimsical musical follows two great friends, the cheerful, popular Frog and the rather grumpy Toad, through four fun-filled seasons.\n* Magical Series Sensory Friendly & ASL-Interpreted Performances |\n Wednesday, \nDecember 9 at 6 p.m.\nStiles & Drewe's The Three Little Pigs\nPurchase Tickets\nBook and Lyrics by \nAnthony Drewe | \nMusic by \nGeorge Stiles | \nDirected by\n Judge Luckey\nJanuary 27 – February 14, 2027\nFrom Stiles and Drewe, the award-winning musical team behind \nHonk!\n and Broadway’s \nMary Poppins\n, comes a very curly musical tale with smart things to say about home and family!\nASL-Interpreted Performances |\n Wednesday, \nFebruary 3 at 6 p.m.\nSeussical - The Musical\nPurchase Tickets\nMusic by\n Stephen Flaherty | \nLyrics by\n Lynn Ahrens | \nBook by\n Lynn Ahrens and Stephen Flaherty | \nCo-Conceived by\n Lynn Ahrens, Stephen Flaherty, and Eric Idle | \nBased on the works of\n Dr. Seuss\nApril 29 – May 16, 2027\nCome see all your favorite Dr. Seuss characters, including Horton, The Cat in the Hat, Gertrude McFuzz, and Lazy Mayzie! Your entire family will embark on a musical adventure, from the Jungle of Nool to the Circus McGurkus to the invisible world of the Whos!\nASL-Interpreted Performances |\n Wednesday, \nMay 5 at 6 p.m.\n***************************************************\nAll Main Stage Performances are held indoors.\n* Magical Spectrum & Sensory Friendly Performances + ASL Interpreted Performances\n | At this performance, there will be smaller audiences and adjusted light and sound cues to create a gentle viewing experience for our \nsensory-sensitive\n friends. (Auditorium lights will remain on at a low setting, so that the theatre will never be truly dark.) We will also offer \nASL-Interpreter services\n at these performances. Select \"ASL Best View\" at check out and look for your assigned seats in the \"Best View\" area at the performance.\nWaitlists |\n Waitlists open one hour prior to the performance at the Box Office, IN PERSON only. We can never offer guarantees, but the first folks on the waitlist are often able to purchase tickets!\n***************************************************\nSeason Audition Information\nSign Up to Be an Usher\nLooking for information about the Summer Hot Dog Season? Visit \nthe Summer Hot Dog Season page!\nLooking for information about school day field trip performances? Visit \nthe Field Trip Information page!\nIf you have any questions about the upcoming season, please contact us at \nchildrens.theatre@paloalto.gov\n.\nTheatre is for everyone!\nPalo Alto Children's Theatre is thrilled to receive an Open Door Achievement Award from Theatre Bay Area, in recognition of our efforts to increase accessibility for Bay Area theatre-going audiences!\nBack to top",
+  "error": "",
+  "photos": []
+ },
+ "bayer-snow-queen": {
+  "url": "https://www.bayerballet.com/onstage",
+  "final_url": "https://www.bayerballet.com/onstage",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "ON STAGE | Bayer Ballet",
+  "og_image": "https://static.wixstatic.com/media/bbdfd3_cce280e68b27468e94ad5d583f39dabc%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/bbdfd3_cce280e68b27468e94ad5d583f39dabc%7Emv2.jpg",
+  "image_candidates": [
+   "https://static.wixstatic.com/media/d94453_cffad8cc7f144bfe863be9c644ad7da9~mv2.jpg/v1/fill/w_147,h_83,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d94453_cffad8cc7f144bfe863be9c644ad7da9~mv2.jpg",
+   "https://static.wixstatic.com/media/d94453_653e971b0664450ead5d4edf5c9f61e9~mv2.jpg/v1/crop/x_0,y_401,w_1267,h_717,q_85,blur_2,enc_avif,quality_auto/d94453_653e971b0664450ead5d4edf5c9f61e9~mv2.jpg",
+   "https://static.wixstatic.com/media/d94453_3c6c79197a414cba83796bb7d54ec2d3~mv2.jpg/v1/fill/w_123,h_65,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d94453_3c6c79197a414cba83796bb7d54ec2d3~mv2.jpg",
+   "https://static.wixstatic.com/media/d94453_c7678b546ac14436b1badc3450b1f95a~mv2.jpg/v1/fill/w_123,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d94453_c7678b546ac14436b1badc3450b1f95a~mv2.jpg",
+   "https://static.wixstatic.com/media/d94453_6719aac1aae742008c77946af374137f~mv2.jpg/v1/fill/w_82,h_54,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d94453_6719aac1aae742008c77946af374137f~mv2.jpg"
+  ],
+  "signals": {
+   "sold_out": [
+    "let Division March 28 (11am) March 29 (11am) Mountain View Center for the Performing Arts Sold Out About Springtime Fairy Tale A magician’s enchanted book opens the door to a magical sprin",
+    "on and artistry developed through the Academy’s training and the guidance of its faculty. Sold out 20th anniversarY SPRING gala presented by the upper divisio n may 24 (1pm & 7pm) mountain",
+    "he upper divisio n may 24 (1pm & 7pm) mountain view center for the Performing Arts Center SOLD OUT Celebrating 20 Years of dance excellence, join us for a spectacular evening as we celebra"
+   ],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [
+   "Saturday, December 19, 2026",
+   "Sunday, December 20, 2026",
+   "March 28",
+   "March 29",
+   "April 17-19",
+   "April 20",
+   "Friday, April 17",
+   "Saturday, April 18",
+   "Sunday, April 19",
+   "may 24",
+   "august 10",
+   "August 11",
+   "August 10",
+   "MAY 25-26, 2024",
+   "May 25"
+  ],
+  "text": "Presented by the Bayer Ballet Upper Division\nPresented by the Bayer Ballet Upper Division\nPresented by the Bayer Ballet Upper Division\nUpcoming Performances\nSnow Queen\nTwo-Act Ballet Based on the Fairy Tale by\nHans Christian Andersen\nPresented by the Bayer Ballet Upper Division\nArtistic Director, Inna Bayer\nA magical ballet for the whole family\nMountain View Center for the Performing Arts\nSaturday, December 19, 2026 \n1:00 PM\nSaturday, December 19, 2026  6:00 PM\nSunday, December 20, 2026 \n1:00 PM\nSunday, December 20, 2026 \n6:00 PM\nTickets \nSNOW QUEEN\nCHOREOGRAPHERS\nInna Bayer\nVasily Medvedev\nStanislav Feco\n​\nPremiering in 2014, Snow Queen has become a cherished Silicon Valley holiday tradition and a highlight of Bayer Ballet’s annual season.\n​\nInspired by one of Hans Christian Andersen’s most beloved fairy tales, Bayer Ballet’s Snow Queen warms the heart and brings magic to the holiday season. Visually captivating and emotionally moving, this full-length youth ballet celebrates friendship, love, and courage.\n​\nWhen the Snow Queen’s icy spell captures Kai, his best friend Gerda sets out on a courageous quest to save him. Guided by love and determination, Gerda’s journey leads her through shimmering rivers, enchanted flower gardens, a magnificent palace, and forests filled with dancing reindeer, doves, and robbers, culminating in the dazzling world of snow and ice that surrounds the Snow Queen’s glittering castle. Through the power of love and unwavering devotion, Gerda breaks the Snow Queen’s spell and rescues Kai, proving that love and friendship prevail.\nThis two-act ballet features hand-painted sets, original costumes, and an award-winning cast of dancers from Bayer Ballet Company & Guest Artists. \nThis performance is 2 hours long, plus a 15-minute intermission, and is suitable for all ages.\nPast Performances\nSpringtme Fairy\nSpringtime\nFairy Tale\nPresented by the Pre-Ballet Division\nMarch 28 (11am)\nMarch 29 (11am)\nMountain View Center for the Performing Arts\nSold Out\nAbout Springtime Fairy Tale\nA magician’s enchanted book opens the door to a magical springtime forest where a delightful fairy tale comes to life. Sweet woodland animals, frolicking foxes, spirited squirrels, joyful dancing ponies, animated toys, and other fairyland creatures fill the stage with wonder and charm.\nWhen the mysterious Bat Queen captures a little bunny, these brave forest friends must join forces on a heartwarming adventure to bring their beloved companion safely home.\nPresented by the students of Bayer Ballet Academy’s Pre-Ballet Division, this whimsical story ballet is set to the beloved music of Tchaikovsky and Rimsky-Korsakov. Featuring beautiful custom-made costumes and hand-painted sets, this enchanting production offers a joyful and imaginative celebration of spring for audiences of all ages.\nHistory of the Springtime Fairy Tale\n​\nFifteen years ago, Bayer Ballet’s Artistic Director, Inna Bayer, created this ballet for the very first students of the Academy. The earliest version, originally performed in winter, was titled Winter Fairytale.\n​\n“My vision for this ballet was to create a whimsical libretto through which young dancers could learn the art of storytelling and performance while demonstrating the technical foundations of the Vaganova method.”\n​\nOver the years, Springtime Fairy Tale has become a cherished tradition and an integral part of the Pre-Ballet Division’s curriculum, helping young dancers develop their performance skills while delighting audiences throughout Silicon Valley.\n​\n​\n​\nPerformance Length: 1 hour and 45 minutes long, including one 15-minute intermission, and is appropriate for all ages.\nApril 17-19 Gala\nSpring Gala:\nDon Quixote Suite\nApril 2026\nFriday, April 17 @7 pm\nSaturday, April 18 @6:30 pm\nSunday, April 19 @3 pm\n​\nMenlo-Atherton \nPerforming Arts Center\n555 Middlefield Rd, Atherton, CA 94027\nPresented by Bayer Ballet's Students\nGuest Artists\nParker Rozzano-Keefe (Phoenix Ballet)\nTyler Cohen (Phoenix Ballet)\nBayer Ballet invites you to its Spring Gala 2026, featuring Don Quixote Suite—a vibrant celebration of classical ballet filled with energy, character, and virtuosity. Performed by Bayer Ballet’s students and joined by distinguished guest artists, this lively production reflects the dedication and artistry developed through the Academy’s training and the guidance of its faculty.\nSold out\n20th anniversarY\nSPRING gala\npresented by the upper divisio\nn\nmay 24 (1pm & 7pm)\nmountain view center for the\nPerforming Arts Center\nSOLD OUT\nCelebrating 20 Years of dance excellence, join us for a spectacular evening as we celebrate two decades of artistry, dedication, and passion at Bayer Ballet’s 20th Anniversary GALA! Experience the impeccable technique and grace of our Upper Division dancers, joined by esteemed guest artists. This unforgettable performance showcases the elegance of the Vaganova method, bringing to life a stunning repertoire of classical and character dance. Be captivated by breathtaking excerpts from beloved ballets, including Paquita and La Bayadère, as we honor the timeless beauty of these classical masterpieces. Don’t miss this grand celebration of elegance, artistry, and emotion—an extraordinary night of dance awaits!\n​\nPerformance Length: Two hours AND 30 minutes plus two 15 minutes intermissions\n2024\nSUMMER GALA\naugust 10 (6:30pm)\nAugust 11 (3:00pm)\nMOUNTAIN VIEW CENTER FOR THE PERFORMING ARTS\nSummer Gala\nPresented by Bayer Ballet Company\nFeaturing Bayer Ballet's Summer Intensive Participants &\nGuest Dancers from Kazakh National Academy of Choreography\nAugust 10 (6:30pm)\nAugust 11 (3:00pm)\nMountain View Center for the Performing Arts\n​\nStep into a world of elegance and grace with our breathtaking production featuring classical works from the world's most treasured ballet productions. Witness the timeless beauty and artistry of renowned pieces such as\n \"Swan Lake,\" \"Paquita,\" and \"La Bayadere,\"\ncome to life on stage. Experience the exquisite choreography, stunning costumes, and emotive storytelling that have captivated audiences for generations. Don't miss this opportunity to immerse yourself in the beauty and splendor of the world's most cherished ballet masterpieces.\nCoppelia\nCOPPELIA\npresented by the upper divisio\nn\nwith guest artists\nMAY 25-26, 2024 (6pm)\nMOUNTAIN VIEW CENTE\nR FOR\nTHE PERFORMING ARTS\nCoppélia Suite\nFeaturing Bayer Ballet Company\n& Guest Dancers from Dutch National Ballet, Atlanta Ballet & Tulsa Ballet\nMay 25 & 26, 2024\n (6pm)\nMountain View Center for the Performing Arts\n​\nMUSIC\n~~~\nLéo Delibes\nCHOREOGRAPHY\n~~~\nVasily Medvedev\nStanislav Feco\n~~~\n​\nCoppélia is considered one of the greatest comic ballets of the 19th Century and remains one of the most cherished classical works in classical ballet repertory. Originally choreographed by Arthur St. Léon in 1870, restaged by Petipa in 1884, and revised by Cecchetti in 1894.\nWe are honored to welcome back choreographers, Vasily Medvedev \n& Stanislav Feco\n, who have \nchoreographed more than 50 works for major ballet companies, including the Bolshoi and Staatsballett Berlin; including Coppélia for the National Ballet of Panama in Panama City & for the National Theatre in Sarajevo, Bosnia and Herzegovina. \ncreative team\nWe are extremely excited and honored to be hosting world-renowned Choreographers,\nVasily Medvedev \nand \nStanislav Fečo.\n​\nThe award-winning team behind this production \nhave choreographed multiple productions of Coppelia for major ballet companies worldwide\n.\nThis production is produced by \nPetipa Heritage Foundation \nand \nBayer Ballet Company\n.\nVASILY MEDVEDEV\nDIRECTOR & CHOREOGRAPHER\n​\nWorld-renowned choreographer of Esmeralda from BOLSHOI and Nutcracker from Staatsballett Berlin. Among Vasily's works is more than 50 titles created for international audience theatres for the major ballet companies. Mr. Medvedev has received numerous awards, including the US Pushkin Legacy with the Pushkin Legacy Ballet Award for choreography of the ballet, Onegin, presented in National Theatre in Prague.\n​\nMr. Medvedev is a Founder and Artistic Director of the International St. Petersburg Dance Open Ballet Festival and St. Petersburg Dance Open Award, and Chairman of the Petipa Heritage Foundation.\nMr. Medvedev is a graduate of the Vaganova Ballet Academy under the guidance of famous  N.Dudinskaia, K.Sergeiev, G.Seliutsky. \nwww.vasilymedvedev.com\n​\nThe Petipa Heritage Foundation, 501(c)3 public charity organization, is an international institution founded in 2022 dedicated to preserving, promoting and studying the work of Petipa, considered the \"father of classical ballet.\"\nSTANISLAV FEČO\nDIRECTOR & CHOREOGRAPHER\nMr. Fečo received his Master of Arts and Bachelor of Arts in Choreography from Vaganova Ballet Academy in St.Petersburg. During his career he has received numerous honors and awards, including: Philip Morris Flower Ballet Award, Best Dancer in Czech Republic, US Pushkin Legacy Ballet Award, Interpretation of Role Onegin⁣⁣.  \n​Principal Dancer credits include: Prague National Theatre⁣⁣, St.Petersburg Russian Ballet⁣⁣, National Theatre in Brno⁣⁣.  Guest Principal Dancer: Teatro Colon in Buenos Aires⁣⁣, Azerbaijan National Ballet⁣⁣, State Ballet in Kazan⁣⁣, and National Opera Donetsk⁣⁣.\n​\nMr. Fečo has participated at prestigious international ballet galas such as Gala des Etoiles in Montreal, Dance Open in St.Petersburg, Gala Due Mondi in Spoleto, World Ballet Stars in Seoul, and World  Ballet Festival in Kiev.\n​\nMr. Feco is the Official Ballet Master, Anton Dolin's Foundation and \nDirector of the Petipa Heritage Foundation.\nwww.stanislavfeco.com\npetipa awards gala\nseptember 23, 2023 \nherbst theatre\nsan francisco\nPetipa Awards Gala\nPresented by Petipa Heritage Foundation\nSaturday, September 23, 5:30 p.m.\nHerbst Theatre, San Francisco\nFEATURING WORLD BALLET STARS\n~~~\nParis Opera Ballet\nDorothée Gilbert and Hugo Marchand \nTeatro alla Scala\nNicoletta Manni and Timofej Andrijashenko \nStaatsballett Berlin\nElisa Carrillo Cabrera and Mikhail Kaniskin \nDutch National Ballet\nMaia Makhateli and Giorgi Potskhishvili \nAstana Opera Ballet\nBakhtiyar Adamzhan \nSan Francisco Ballet\nSasha De Sola \nInternational Ballet Stars\nLucia Lacarra and Matthew Golding \nCompañía Nacional de Danza de México\nBayer Ballet Company\n​\nHONORED GUESTS\n~~~\nNatalia Makarova \nTed Brandsen, Director of Dutch National Ballet.\n​\nExperience an evening of ballet brilliance as San Francisco becomes the world's ballet capital for one night only. Join us as we celebrate the esteemed laureates of this year's Petipa Awards, including the legendary Natalia Makarova and Pierre Lacotte (in memoriam).\nThroughout the evening, you will witness the exceptional artistry and technical skills of our award-winning cast from the world’s most illustrious ballet companies such as the Paris Opera Ballet, Staatsballett Berlin, New York City Ballet, Teatro alla Scala, Dutch National Ballet, Compañía Nacional de Danza, and Astana Opera Ballet.\nThe highly anticipated performance program weaves together the rich tapestry of ballet's past and present, featuring several premiere works. The night will commence with the U.S. premier of the stunning Grand Pas Electrique from Petipa's long-forgotten  ballet Bluebeard. Experience a dance tribute to Pierre Lacotte, choreographed by Vasily Medvedev exclusively for this special occasion to honor his legacy. In addition to classical masterpieces, the evening also showcases contemporary works by world-renowned choreographers including John Cranko, Itzik Galili, Nacho Duato, Kenneth MacMillan, Yuri Possokhov, Marco Goecke, Edwaard Liang, Manuel Legris, and Mauro Bigonzetti, highlighting the diversity and innovation of ballet today.\nVIP ticket holders will enjoy a red carpet arrival, access to the VIP lounge, and a post-performance wine reception with honored laureates and ballet stars in the elegant Green Room of the theater, creating memories that will last a lifetime.\nJoin us for this remarkable event that celebrates the brilliance of ballet and its enduring legacy. Do not miss your chance to be part of ballet history. A cast of award-winning world ballet stars (subject to change). \nesmeralda suite\n& gala\nmay 28-29, 2023\nPlay Video\nShare\nWhole Channel\nThis Video\nFacebook\nTwitter\nPinterest\nTumblr\nCopy Link\nLink Copied\nNow Playing\n01:37\nPlay Video\nNow Playing\n03:15\nPlay Video\nNow Playing\n03:51\nPlay Video\nEsmeralda\n~\nONE-ACT BALLET SUITE\n~\n& Gala\nPALACE OF FINE ARTS\nSAN FRANCISCO\nMAY 28 & 29\n2023\n​\nPRODUCED BY\nPetipa Heritage Foundation\nBayer Ballet Company\n​\nCHOREOGRAPHER, DIRECTOR \n& MUSICAL CONCEPT\nVasily Medvedev\nStanislav Feco\nAfter Marius Petipa\n​\nLIBRETTO\nYana Temiz\n​\nMUSIC\nCesare Pugni\nThis new version of \"Esmeralda,\" created by choreographers Vasily Medvedev and Stanislav Fečo spe\ncifically for Bayer Ballet Company is a suite of the best ballet numbers included in the treasury of world classical dance. Based on the Bolshoi production, a one-act edition of Esmeralda was created and designed, especially for young performers of the Bayer Ballet.\nThe libretto by Jules Perrault and Victor Hugo, based on the novel \"Notre Dame de Paris,\" was shortened and remade by Vasily Medvedev and librettist Yana Temiz. In the Gothic story about the fate of the beautiful gypsy Esmeralda, there are n\now fewer secondary characters and one main storyline was left. This is a beautiful story of love and jealousy, ending, according to the traditions of the imperial theatres, with a happy end and the triumph of goodness.\n​\nPERFORMANCE SCHEDULE\nACT 1: Gala (1 hour)\nIntermission (20 minute\ns)\nACT 2: Esmeralda Suite (1 hour & 15 minutes)\n​\nBayer Ballet will follow the \nPalace of Fine Arts COVID safety policy\n;\n please review prior to attending the performance.\nthe rose & the butterfly\n~ a love story\nmay 29-30, 2022\nRose and Butterfly Love Story\nWorld Premiere (August, 2021)\nThe Rose and the Butterfly - a Love Story\nimages: Mark Kitaoka & Tracy Martin Photography\nThe Rose and the Butterfly\n- a Love Story \nTwo-Act Ballet\nPALACE OF FINE ARTS\nSAN FRANCISCO\nMAY 29-30, 2022\n6PM\n​\nPRODUCED BY\nPetipa Heritage Fund\nBayer Ballet Company\n​\nCHOREOGRAPHER, DIRECTOR & MUSICAL CONCEPT\nVasily Medvedev\n​\nASSISTANT CHOREOGRAPHER\nStanislav Feco\n​\nLIBRETTO\nYana Temiz & Vasily Medvedev after Ivan Vsevolozhsky\n​\nMUSIC\nRicardo Drigo\n​\nJoin a cast of majestic butterflies and flowers as their garden celebration is interrupted by a fierce storm—and even fiercer competition.  This whimsical tale reveals how inner beauty overcomes adversity to win the love of the Butterfly Prince.\nThe last ballet of Marius Petipa is traditionally considered to be \"The Magic Mirror\" delivered in 1903. However, the \"honorary\" title should be given to another performance, “The Romance of the Rosebud and the Butterfly, \"which was scheduled to premiere on 1904 on the stage of the Hermitage Theater, but never took place.\n​\nWith limited historical materials to study, Medvedev created this original choreography for this ada",
+  "error": "",
+  "photos": []
+ },
+ "woodside-village-band": {
+  "url": "http://www.windband.org/woodside/",
+  "final_url": "http://www.windband.org/woodside/",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "Woodside Village Band - Home Page",
+  "og_image": "",
+  "image_candidates": [
+   "http://www.windband.org/woodside/wvb_440.gif",
+   "http://www.windband.org/woodside/poster/WVB%20Dec%20Flyer%202026-355.jpg",
+   "http://www.windband.org/woodside/photos/260426/260426-WVB-3-720.jpg",
+   "http://www.windband.org/woodside/Gallagher_2017.jpg",
+   "http://www.windband.org/woodside/Gordon_2013.jpg"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "free"
+  ],
+  "dates": [
+   "December 19, 2026",
+   "August 6, 1988",
+   "November 20"
+  ],
+  "text": "Past\n Concerts\nThe Woodside Band\nMembership Roster\nThe Conductor\nRepertoire\nMaps and Directions\nConcert\n Photos\n Recordings\nWoodside Village Band \nWinter Concert\n 2026\nYessica Gallagher, Conductor\n Nick Gaydos, Co-Conductor\n click on thumbnail for larger version\nWoodside High School Performing Arts Center\nDecember 19, 2026 - 3:00 PM\n 199 Churchill Avenue, Woodside, CA 94061\n Free Admission and Parking / Donations Welcomed\nTitle\nComposer / Arranger\nSleigh Ride\nLeroy Anderson\nA Christmas Festival \nLeroy Anderson\nMarch of the Toys\nVictor Herbert / Herbert L. Clarke\nGreensleeves\nOld Air / Wally Johnson\nCarol\n of the Bells\nM. Leontovich & P. Wilhousky / \n     Sean O'Loughlin\nThe Christmas Song \nMel Torme & Robert Wells /\n Jerry Nowak\nScenes from \"The Nutcracker\" \nPeter Ilyich Tchaikovsky /\n Michael Story\nSupport the Woodside Village Band\n Donations to the Woodside Village Band Fund cover the basic costs of\n rehearsal and equipment space, advertisements, concert programs, and\n the purchase of new music.\nPast\n Concerts\nMusicians Wanted\n The Woodside Village Band is adding musicians to our group.  We\n are welcoming members in all of our sections. Auditions are not\n required, just a love of making music with the group.  Additional\n information about the band, our rehearsal venue, and history can be\n found below. \nRehearsals are on Monday evenings, from 7:30 to 9:00 PM, in the Band\n Room of the Woodside High School, 199 Churchill Avenue, Woodside, CA (\nsee map below\n). The Band Room is at the back of the\n Performing Arts Center. Chairs and music stands are provided. If you are\n interested in joining our rehearsals, please contact our Conductor,\n Yessica Gallagher, at \nwoodsidevillageband@gmail.com\nso that she can arrange a chair and music folder for you. You are\n also welcome to talk to the conductor and musicians if you attend one of\n our concerts.\nThe\n Woodside Village Band\nThe \nWoodside Village Band\n (WVB) is composed of amateur\n musicians from the communities of the San Francisco Peninsula.  The\n group was organized in 1988 with the goal of bringing the music of the\n wind ensemble and the concert band to the local community.  It\n meets weekly to rehearse music for concerts which are performed every\n few months at indoor and outdoor concerts.  \nRehearsals\n are on Monday evenings, from 7:30 to 9:00 PM, in the Band Room of the\n Woodside High School, 199 Churchill Avenue, Woodside, CA (\nsee\n map below\n). The Band Room is at the back of the Performing Arts\n Center. Chairs and music stands are provided.\n  All\n rehearsal and performance time is donated by the players.\n  Membership is open to all interested musicians, who need not be\n residents of the town of Woodside. \n The history of the Woodside Village Band began in the Spring of 1988,\n at the end of the run of \"The Music Man,\" a production by the Woodside\n Players and George Sellman to benefit the Woodside School Foundation.\n  After a schedule of strenuous rehearsals and successful\n performances, the players in the orchestra didn't want it to end.\n  Some of them asked the conductor, \nRichard\n Gordon\n, if there wasn't some way to make the small pit orchestra\n the core of some permanent musical organization. \n It was probably inevitable that, having originated with \"The Music\n Man,\" the new group would be a band, not a chamber orchestra or other\n string ensemble.  To find all the musicians necessary for a full\n concert band, Mr. Gordon recruited players from all parts of the San\n Francisco Peninsula (and beyond), promising them a chance to play\n challenging music for a possibly non-existent audience for no money.\n  They came, anyway.  The Woodside School offered its music\n room for rehearsals.  The Woodside Community Foundation gave a\n donation to defray the cost of sheet music until the first concert could\n bring in paying customers. \n The first concert was held on August 6, 1988, at the Woodside Village\n Church (no relation).  The program opened with Shostakovich and\n ended with Wagner, with Gustav Holst, William Schuman, and John Philip\n Sousa in between.  The Audience was shocked, surprised, and finally\n delighted at the quality of music performed by the new group.\n  Since then, attendance at the Band's concerts has grown steadily,\n as first-time concertgoers bring friends to subsequent events.  In\n 1989, the Band played for the pre-game ceremonies at Woodside Night at\n Candlestick Park, ensuring a win for the San Francisco Giants over the\n Houston Astros.  Free outdoor concerts have been given in the\n summer at the natural amphitheater of the Woodside School. \n In the 1880's, a much smaller America supported over 100,000 bands in\n cities, towns, and villages throughout the country.  The\n automobile, movies, and finally radio ended that chapter in American\n musical history; today, it's a rare community that can boast of its own\n band.  Woodside is that kind of place. \n \"When we see a town with flourishing public enterprises, such\n as newspapers, schools, libraries, picture galleries, literary and\n scientific societies, concert halls, theaters, Brass Bands, etc., we\n need not be told that it is the dwelling place of intelligent and\n cultivated people, for in all these institutions supported by its\n inhabitants we recognize the unfailing indications of culture and\n refinement, and, on the other hand in a place where the newspapers are\n poor and badly patronized, where the churches and school-houses show\n broken windowpanes, dilapidated fences, weather stained, paintless walls\n and gates off their hinges, where there is no theater, no literary\n societies, no Band and no musicians, in such a place the stranger can\n see at a glance that enterprise, public spirit and vital energy are\n wanting in the people.  In this age the horn blowing organizations\n are recognized as essential elements in the great march of popular\n enlightenment, and a town that can not sound its own trumpet, but must\n send out and hire assistance from its neighbors on all public occasions,\n can not lay claim to having reached a very high standard of\n advancement.\"\n G. F. Patton\n \"A Practical Guide to the Arrangement of Band Music\", 1875 \nRoster\nMore\n Photos\nOur Conductor\nYessica Gallagher\n is an elementary music teacher and we\n appreciate her musical and administrative talents in leading the\n Woodside Village Band (WVB). Initially a member of the WVB's\n clarinet section, she assumed the role of conductor following\n the untimely loss of our founding conductor, Richard Gordon.\nHonoring our\n founding Conductor\nRichard Gordon\n (1948 - 2016) directed the Woodside\n Village Band since 1988 and conducted the orchestra for the\n productions of the Woodside Players since 1987. A free-lance\n design engineer, Mr. Gordon lived in the Bay Area since 1980\n with his wife and two daughters. In common with the late Gerard\n Hoffnung (a graphic artist and tuba player), Mr. Gordon's\n creative activities spanned the two worlds of music and\n commerce. His engineering friends considered him a fine\n conductor, while his musician acquaintances believed him to be\n an excellent engineer.\nRepertoire\n An inverse chronological listing of music performed by the Woodside\n Village Band. \nMaps\nInteractive map of the Rehearsal Room at the Woodside\n High School, 199 Churchill Ave., Woodside, CA.\n (37.4451106,-122.2325697)\nGoogle\n Bing\nInteractive WWW maps showing the area around the\n Woodside School (3195 Woodside Road, Woodside, CA 94062)\nGoogle\nYahoo\nMSN\n Maps\nMapQuest\nMapsOnUs\nReturn to the Wind Band Home Page \n Last Updated:  9 November 2026\n http://WindBand.org/woodside/ \n E-mail comments and suggestions to: \nwoodside@windband.org\nCopyright © 1999 - 2026   Roy Stehle, Palo Alto, CA,\n USA. All rights reserved.",
+  "error": "",
+  "photos": []
+ },
+ "dickens-fair": {
+  "url": "https://dickensfair.com/tickets/",
+  "final_url": "https://dickensfair.com/tickets/",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "Tickets | Dickens Fair",
+  "og_image": "",
+  "image_candidates": [],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [
+    "Weekends! (Nov. 21, 22, 27, 28, 29; photo I.D. required at Will Call.) No reservation or ticket is required. Just go to the Will Call window with your active ID and they will assist you. Remember t"
+   ],
+   "deadline": [],
+   "age_limit": [
+    "ral Admission Ticket prices, sales beginning November 1: General Adult (All day ticket - Ages 13 and up): $50.00 ( $56.56 total*) General Youth (All day ticket - Ages 5-12): $30.00 ( $35.8",
+    "day ticket - Ages 13 and up): $50.00 ( $56.56 total*) General Youth (All day ticket - Ages 5-12): $30.00 ( $35.86 total*) Children under 5: FREE 2026 Twilight Admission, 3:00pm to 6:0"
+   ]
+  },
+  "prices": [
+   "$15.00",
+   "$20",
+   "$20.00",
+   "$200.00",
+   "$211.81",
+   "$25.51",
+   "$30.00",
+   "$35.00",
+   "$35.86",
+   "$41.04",
+   "$50.00",
+   "$56.56"
+  ],
+  "dates": [
+   "Nov. 21 – Dec. 20, 2026",
+   "November 1",
+   "Nov. 21",
+   "Nov. 21 - Dec. 20"
+  ],
+  "text": "5 weekends 10-6, Nov. 21 – Dec. 20, 2026, plus the Friday after Thanksgiving\nBUY TICKETS\nHome\nTicket Info\nEvent Info\nGeneral Information\nGalleries\nPhoto Galleries\nVideos\nA Stroll Through the Fair\nFAQ\nMaps and Listings of Dickens’ London\nAccommodations\nMedia Info\nMedia Assets\nSponsors & Special Thanks\nHistory of the Dickens Fair\nKeep Informed & Contact Us\nShow\nEntertainments, Delights, & Diversions\nExperiences\nStage Schedules\nCharacters You May Meet\nChildren’s Tour of London\nShops\nHoliday Handcraft Marketplace\nDelicacies & Libations\nParticipate\nPrepare for the Fair\nPublic Costume Policy\nThe World of Charles Dickens\nBiography of Charles Dickens\nDiscover the Heart of Dickens\nA Brief History of Dickens’ London\nVictorian Timeline\nSuggested Readings\nDickens’ Bibliography\nOnline Resources\nHow to Get Involved\nVictorian Costume Guidelines\nInclusion, Equity, & Impact\nHome\nTicket Info\nEvent Info\nGeneral Information\nGalleries\nPhoto Galleries\nVideos\nA Stroll Through the Fair\nFAQ\nMaps and Listings of Dickens’ London\nAccommodations\nMedia Info\nMedia Assets\nSponsors & Special Thanks\nHistory of the Dickens Fair\nKeep Informed & Contact Us\nShow\nEntertainments, Delights, & Diversions\nExperiences\nStage Schedules\nCharacters You May Meet\nChildren’s Tour of London\nShops\nHoliday Handcraft Marketplace\nDelicacies & Libations\nParticipate\nPrepare for the Fair\nPublic Costume Policy\nThe World of Charles Dickens\nBiography of Charles Dickens\nDiscover the Heart of Dickens\nA Brief History of Dickens’ London\nVictorian Timeline\nSuggested Readings\nDickens’ Bibliography\nOnline Resources\nHow to Get Involved\nVictorian Costume Guidelines\nInclusion, Equity, & Impact\nTicket Information\nTickets Now on Sale!\nPlease note: this website is the ONLY authorized place to purchase tickets. There are no authorized ticket resellers. \n*Totals listed are after ticketing platform and credit card fees.\n2026 General Admission Ticket prices, sales beginning November 1:\nGeneral Adult\n (All day ticket - Ages 13 and up): \n$50.00 \n(\n$56.56 total*)\nGeneral Youth\n (All day ticket - Ages 5-12): \n$30.00 \n(\n$35.86 total*)\nChildren under 5: FREE\n2026 Twilight Admission, 3:00pm to 6:00pm entry, sales beginning November 1:\nA great excuse to visit the Dickens Fair for a second time for shopping, dinner or a show!\nAdult Twilight Ticket\n (entry after 3 pm): \n$35.00 \n($41.04 total*)\nChild Twilight Ticket\n (entry after 3 pm): \n$20.00 \n($25.51 total*)\n2026 Active Military Discount\nActive Military:\n 1st & 2nd Weekends \nFREE\n Admission\nActive Military personnel along with three family members will receive FREE Admission on our First and Second Weekends!\n(Nov. 21, 22, 27, 28, 29; photo I.D. required at Will Call.)\nNo reservation or ticket is required. Just go to the Will Call window with your active ID and they will assist you. Remember that children under 5 never need a ticket and do not count toward the 4 free tickets. Thank you and your family for your service.\nThe 2026 Pickwick Club Season Pass\nJoin the Pickwick Club and count yourself among the merriest of Christmas Keepers. With the purchase of a season pass you can become a member of this illustrious club. The \n2026 Season Pass\n price is \n$200.00 \n($211.81 total*) (over $600 in value!).\nBy ordering a Pickwick Club season pass, you will receive with our sincere compliments:\nA Pickwick Club membership card.\nAdmission to all 11 days of the 2026 Dickens Christmas Fair (excluding parking), and 10% off all items purchased at the \"Patterson & Sons\" Fair memorabilia store and other participating locations displaying the Pickwick Club insignia.\nFree coat and parcel check.\nExperiences\nVisitors can enrich their Victorian holiday with epicurean adventures and mysteries to solve in these curated \nExperiences.\nPort and Chocolate Tasting\nA delicious adventure into the romance and fantasy of Port wine, a true Victorian favorite, paired with \nBramosia Chocolates\n.\nGin Tasting\nThe dangerous and delicious history of Gin, including \ntastings of different types and a choice of cocktail from one of the selections\n.\nJekyll and Hyde Pub Crawl\nSolve the mystery and bring Mr. Hyde to justice while imbibing custom designed elixirs at four London pubs.\nThe Dark Garden Corset Experience\nLace up in luxury with world-renouned corsetiere \nDark Garden\n. Includes complimentary sparkling wine, and store credit. Purchase or simply photograph & dream.\nImportant Ticket Information:\nTickets are good for any one date of the event of the 2026 season.\nIn order to control attendance and maintain comfort within the event on busy days, tickets will not be sold on site. \nAll tickets must be purchased ONLINE ONLY\n. We recommend that you plan to come early in the day and early in the season!\nPlease be aware that ALL tickets are NON-Refundable\n. Although non-refundable, tickets are fully \ntransferable\n, and can be gifted to any person of your choosing.\nSeason Passes are not transferable, and must be presented with a photo I.D.\nParking fees are charged at the entrance to the lot by the Cow Palace. The Cow Palace charges $20 per vehicle for parking. (Please email us about large vehicle parking.)\nWheelchairs: The Fair is accessible. Wheelchairs are available for rental at the Cloak and Parcel Check inside the Lower Lobby for $15.00 per half day (4 hours) or $30.00 per full day (4+ hours) on a first-come, first-served basis.\nFor general questions about the event, please refer to our \nFAQ\n page.\nIf you still have event or ticket related questions, please email \n[email protected]\n.\nLegal Bits\nTickets may not be sold for cash on Fair premises. In accepting a ticket, the holder releases Fair owners and management, the Cow Palace, and Agricultural District 1-A, from all liability in the event of accident, property damage, or theft while on Fair premises. Holder grants permission to The Great Dickens Christmas Fair and its agents to utilize ticket holders’ (and their minor children’s) likeness or image incidental to any live or other recording.\nRed Barn Productions reserves the right to refuse admittance to any customer not only based on its discretion, but also for health safety or other reasons such the customer being unruly, disrupting the business or its operations, causing injury, stress, or upset to employees, contractors or other customers.\nHappy Holidays!\n“There is nothing in the world so irresistibly contagious as laughter and good humor.”\n~ Charles Dickens, A Christmas Carol\nSubscribe to our newsletter\nLeave this field empty if you're human: \nJoin us for 5 Weekends in 2026:\nNov. 21 - Dec. 20, 10am - 6 pm\nAt the historic Cow Palace!\nBUY TICKETS\nGeneral Inquiries\n[email protected]\nCopyright © 2014-\n Red Barn Productions | \nDisclaimer\n | \nPrivacy Statement\n | \nOpt-Out Preferences\n | Website by \nWeb Dog Digital\nFollow\nFollow\nManage Consent\nTo provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.\nFunctional\nFunctional\nAlways active \nThe technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.\nPreferences\nPreferences\nThe technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.\nStatistics\nStatistics\nThe technical storage or access that is used exclusively for statistical purposes.\nThe technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.\nMarketing\nMarketing\nThe technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.\nManage options\nManage services\nManage {vendor_count} vendors\nRead more about these purposes\nAccept\nDeny\nView preferences\nSave preferences\nView preferences\n{title}\n{title}\n{title}\nManage consent\nSecret Link\nSkip to content\nOpen toolbar\nAccessibility Tools\nIncrease Text\nDecrease Text\nGrayscale\nHigh Contrast\nNegative Contrast\nLight Background\nLinks Underline\nReadable Font\nReset",
+  "error": "",
+  "photos": []
+ },
+ "filoli-holidays": {
+  "url": "https://filoli.org/holidays/",
+  "final_url": "https://filoli.org/holidays/",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "Holidays at Filoli | Filoli Historic House & Garden",
+  "og_image": "https://filoli.org/media/xbcltkxd/filoli-holiday-lights-inmenlo-11-20-2022-0194-6.jpg",
+  "image_candidates": [
+   "https://filoli.org/media/l5nh02dx/filoli-holiday-lights-inmenlo-11-20-2022-0194-9-1400x933.webp?anchor=center&rmode=crop&width=320&height=960&quality=80",
+   "https://filoli.org/media/5czlbqvu/adobestock_2159918364.jpeg?anchor=center&rmode=crop&width=320&height=180&quality=80",
+   "https://filoli.org/media/se5pe5s0/olivia-marshall-filoli-holiday-40-19.jpg?anchor=center&rmode=crop&width=320&height=180&quality=80",
+   "https://filoli.org/media/g50knftz/img_9239.jpeg?anchor=center&rmode=crop&width=320&height=180&quality=80",
+   "https://filoli.org/media/fjwjpdy0/olivia-marshall-thistlewyck-12-2.jpg?rxy=0.42169993560849967%2C0.5329899119982829&rmode=crop&width=320&height=180&quality=80"
+  ],
+  "signals": {
+   "sold_out": [
+    "embers receive free daytime and evening admission with no reservation required — even on sold-out days. What are the run times for the Holiday Events? Daytime and Holiday Lights experien"
+   ],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [
+    "ouse Runs : Nov 14–Jan 10 · Thistlewyck closes Jan 3 From : $40 Members : Free admission, reservation required. Member mornings starting from 9am. Daytime Tickets BY NIGHT Holiday Lights Hours : 4–10",
+    "ers receive free daytime admission to Holidays at Filoli, including Thistlewyck Village. Advance reservation is required, and tickets are subject to availability. All members also receive 20% off u",
+    "for All, and Community Family members receive free daytime and evening admission with no reservation required — even on sold-out days. What are the run times for the Holiday Events? Daytime and Holi"
+   ],
+   "deadline": [],
+   "age_limit": [
+    "Sparkling Cider Still water Sparkling water Tickets: $125 Adults, $60 Underage, Children ages 0-4 are free and not counted towards total guest count Members receive 10% off Reserve Ballr"
+   ]
+  },
+  "prices": [
+   "$1",
+   "$10",
+   "$125",
+   "$159",
+   "$20",
+   "$40",
+   "$45",
+   "$60",
+   "$950",
+   "free"
+  ],
+  "dates": [
+   "November 14, 2026",
+   "January 10, 2027",
+   "Nov 14–Jan 10",
+   "Jan 3",
+   "Dec 11",
+   "Dec 14",
+   "Dec 15",
+   "Dec 16",
+   "Dec 17",
+   "Dec 18",
+   "Dec 12",
+   "Dec 19",
+   "Dec 26",
+   "January 3, 2027"
+  ],
+  "text": "Play\nPause\nTurn sound on\nTurn sound off\nHoliday Magic Grows Here\nNovember 14, 2026 – January 10, 2027\nTwo ways to celebrate: by day or by night.\nBuy Tickets\nHome\nHolidays\nHolidays at Filoli\nChoose Your Holiday Experience\nBY DAY\nHoliday Daytime\nHours\n: 10am–3:30pm (last entry 1:30pm)\nIncludes\n: Decorated Historic House · Garden · Thistlewyck Village & Family Farm\nBest For\n: Families with kids, and anyone who loves a beautifully dressed historic house\nRuns\n: Nov 14–Jan 10 · Thistlewyck closes Jan 3\nFrom\n: $40\nMembers\n: Free admission, reservation required. Member mornings starting from 9am.\n Daytime Tickets\nBY NIGHT\nHoliday Lights\nHours\n: 4–10pm (last entry 8pm)\nIncludes\n: Decorated Historic House · Garden · 350,000 holiday lights\nBest For\n: Date nights, friends and families after dark\nRuns\n: Nov 14–Jan 10\nFrom\n: $45\nMembers\n: Guild and above: 20% off | Circle: free\n Holiday Lights Tickets\nDay and evening are separate tickets.\nBY DAY · 10AM–3:30PM\nHoliday Daytime \nOne ticket, two ways to enjoy it: the House dressed for the season, and a storybook village in the redwoods.\nFOR GROWN-UPS\nThe House, Dressed for the Season\nTartans and evergreen garland fill the Historic House for Celtic Connections, celebrating Filoli’s century-old ties to Muckross House in Ireland.\nFOR FAMILIES\nThistlewyck Village & Family Farm\nFestive trains in the redwoods, mini cows, goats, sheep and donkeys at the new Family Farm, and games at the Elf Academy.\n Daytime Tickets\nMore Daytime Fun\nHoliday Teas\n Dec 11th 2026: 11am - 12:30pm\nMore dates \nDec 11th 2026: 1pm - 2:30pm \nDec 11th 2026: 3:30pm - 5pm \nDec 14th 2026: 11am - 12:30pm \nDec 14th 2026: 1pm - 2:30pm \nDec 14th 2026: 3:30pm - 5pm \nDec 15th 2026: 11am - 12:30pm \nDec 15th 2026: 1pm - 2:30pm \nDec 15th 2026: 3:30pm - 5pm \nDec 16th 2026: 11am - 12:30pm \nDec 16th 2026: 1pm - 2:30pm \nDec 16th 2026: 3:30pm - 5pm \nDec 17th 2026: 11am - 12:30pm \nDec 17th 2026: 1pm - 2:30pm \nDec 17th 2026: 3:30pm - 5pm \nDec 18th 2026: 11am - 12:30pm \nDec 18th 2026: 1pm - 2:30pm \nDec 18th 2026: 3:30pm - 5pm \nStep into the Garden House this holiday season, aglow with lights and seasonal blooms, for a family-style afternoon tea with tiered treats and sparkling wine.\nRead more \nFiloli Reserve: A Legacy Wine Tasting\n Dec 12th 2026: 12pm - 1pm\nMore dates \nDec 12th 2026: 1:30pm - 2:30pm \nDec 12th 2026: 3pm - 4pm \nDec 19th 2026: 12pm - 1pm \nDec 19th 2026: 1:30pm - 2:30pm \nDec 19th 2026: 3pm - 4pm \nDec 26th 2026: 12pm - 1pm \nDec 26th 2026: 1:30pm - 2:30pm \nDec 26th 2026: 3pm - 4pm \nEnhance your Holidays at Filoli visit with an exclusive wine tasting featuring Chase Cellars wines in the charming Garden House.\nRead more \nFlora Party: Holiday Wreaths\n Dec 11th 2026: 10am - 12pm\nMore dates \nDec 11th 2026: 2pm - 4pm \nDec 15th 2026: 10am - 12pm \nDec 15th 2026: 2pm - 4pm \nDec 16th 2026: 10am - 12pm \nDec 16th 2026: 2pm - 4pm \nDec 17th 2026: 10am - 12pm \nDec 17th 2026: 2pm - 4pm \nDec 18th 2026: 10am - 12pm \nDec 18th 2026: 2pm - 4pm \nCelebrate the season with a one-of-a-kind wreath-making experience set in the heart of the holidays.\nRead more \nPrevious item\nNext item\nBY NIGHT · 4–10PM\nHoliday Lights\nThe Bay Area's most magical evening wonderland with 350,000 lights across the House and Garden.\n 210-foot light tunnel\n The House and Garden illuminated\n Famous hot cocoa\nChoose Your Ticket\nSTANDARD\nHoliday Lights\nTimed entry. Choose your date and arrival time. \nFrom $45\nMembers: Guild and above 20% off · Circle free\n Book Holiday Lights\nPREMIUM\nAnytime+\nArrive any time that evening, plus easy date changes, a festive drink, light-up necklace, 3D lights glasses, collectible pin and 20% off eligible retail.\nFrom $159\nMembers: $20 off\n Book Anytime+\nNight Upgrades\n Private Fire Pit Experience\nNovember 14, 2026–January 10, 2027\n4:30pm & 7pm\nGather your favorite people for an intimate & cozy evening under the stars, surrounded by holiday glow at your own private fire now available for groups of up to 8 or 12 guests.  \n Learn More\nExperience Includes: \n90-minute experience for up to 8 or 12 guests\nAdmission to Holiday Lights\nYour own private firepit and covered area\nTable service with included beverages \nA collectible holiday mug for each guest\nOption to order a grazing board through the Quail Café. Pre-order\n link\n.\nTickets start at $950 per group up to 8 guests and from $1,500 per group of up to 12 guests.\nChildren under 5 are free and not counted towards total guest count\nMembers receive 10% off\n*Beverage options include Mulled wine, hot whiskey cider, hot cocoa, wine and non-alcoholic options available upon request.\n Reserve Fire Pits\n Ballroom Champagne Lounge\nNovember 14, 2026–January 10, 2027\n4:30pm, 6pm, & 7:30pm\nStep into the timeless elegance of Filoli’s grand Ballroom and savor a curated flight of three exceptional Champagne selections to elevate your Holidays.\n Learn More\nExperience Includes: \nEvening Admission to Holiday Lights\nCurated flight featuring \nMoët\n Hennessy & \nMoët\n & Chandon.\nNon-alcoholic wine\nMartinelli's Sparkling Cider\nStill water\nSparkling water\nTickets: $125 Adults, $60 Underage, \nChildren ages 0-4 are free and not counted towards total guest count\nMembers receive 10% off\n Reserve Ballroom Lounge\nLooking for Private Experiences?\n Check out Holiday Private Experiences\nFrequently Asked Questions\n Is Parking Available?\nYes, parking will be available in each of the Filoli parking lots.\n Is this wheelchair and stroller accessible?\nYes, the house and garden are accessible to wheelchairs and strollers. Wagons are not allowed. We have free wheelchairs located at the Guest Services booths*, please ask upon check-in.\n*Free wheelchairs are pending availability and are provided on a first come, first serve basis. \n Can I re-enter if I leave?\nYes, guests must show their wristbands upon reentry.\n I’m a member, what are my benefits for this event?\nMembership benefits for this event as follows: \nAll members\n receive free daytime admission to Holidays at Filoli, including Thistlewyck Village. Advance reservation is required, and tickets are subject to availability.\nAll members\n also receive 20% off up to 4 additional daytime admission tickets.\nFiloli - Guild level members and above\n receive 20% off Holiday Lights (evening) tickets.\nCircle, Family for All, and Community Family members \nreceive free daytime and evening admission with no reservation required — even on sold-out days.\n What are the run times for the Holiday Events?\nDaytime and Holiday Lights experiences are available from November 14, 2026 - January 10, 2027\nThistlewyck Village will be available from November 14, 2026 - January 3, 2027\n When does daytime admission end and evening admission begin?\nDaytime runs from 10am - 3:30pm with the latest admission at 1:30pm.\nEvening runs from 4pm - 10pm, with the latest admission at 8:00pm.\n Does Thistlewyck require a separate ticket?\nNo, Thistlewyck is a part of your daytime experience. To access Thistlewyck please reserve a Holiday Daytime Ticket. \n Can I enter earlier than the time on my ticket?\nNo, you must enter at the selected time on your ticket. If you would like to change your entry time, please contact us at \n[email protected]\n. to reschedule it. There is a $10 rescheduling fee per ticket.\n Can I enter later than the time on my ticket?\nFor a better experience, we recommend you enter at the selected time on your ticket. However, if you arrive later than the original time, you will be able to enter.\n Can I reschedule my tickets?\nTickets can be rescheduled by contacting \n[email protected]\n.\n There is a $10 rescheduling fee per ticket. Please allow for up to 48 hours for us to process the reschedule request. \n Are tickets refundable?\nTickets are non-refundable.\n Can I stay for the evening if I have General Admission?\nAdmission for daytime and evenings are different. Please purchase a Holiday Lights or a Holiday Lights Anytime + ticket if you are planning to stay.\n Will Quail Café be open?\nThe Quail Cafe is open daily until 9:30pm.\nThe cottages and bars in the Garden are open daily until 9:30pm.\n Will there be shops open?\nThe Clock Tower Shop is open until 10pm.\nThe Trail Head Store is open until 3:30pm.\n Does Museums for All (EBT) cover Holidays?\nYes, Holiday Daytime and Holiday Lights tickets are covered by Museums for All and Community Family membership. SNAP EBT cardholders receive 4 free admission tickets each day, and can book ahead by contacting \n[email protected]\n.\nCommunity Family and Family for All members receive 4 free adults and up to 6 children under 18 each day. \n What do I do if it rains on the date I have tickets for?\nFiloli is open rain, or shine. Tickets can be rescheduled by contacting \n[email protected]\n.\n There is a $10 rescheduling fee per ticket. Please allow for up to 48 hours for us to process the reschedule request. \n Help, I've lost my item! What do I do if I have lost an item at Filoli?\nIf you have lost or misplaced an item on our property during your visit, please email \n[email protected]\n or call our Guest Experience team at 650.364.8300 x231.\nHolidays Map\nExplore the magic of the season with the Holidays Map!\n Downloadable Holidays Map (PDF)\nWith Support From",
+  "error": "",
+  "photos": []
+ },
+ "illuminodyssey": {
+  "url": "https://curiodyssey.org/illuminodyssey10",
+  "final_url": "https://curiodyssey.org/illuminodyssey10",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "IlluminOdyssey 10 - CuriOdyssey",
+  "og_image": "https://curiodyssey.org/wp-content/uploads/2026/10/Inside-IlluminOdyssey-24-of-43-Large.jpeg",
+  "image_candidates": [
+   "https://curiodyssey.org/wp-content/uploads/2025/10/Contact-Email.png",
+   "https://curiodyssey.org/wp-content/uploads/2025/10/Contact-Phone.png",
+   "https://curiodyssey.org/wp-content/uploads/2025/09/Social-Facebook-Small.png",
+   "https://curiodyssey.org/wp-content/uploads/2025/09/Social-Instagram-Small.png",
+   "https://curiodyssey.org/wp-content/uploads/2025/09/Social-Linkedin-Small.png"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [
+    "ber 13, from 9:30 AM–12:30 PM for general admission and 1:30–4:30 PM for Sensory Sunday. Registration is required to attend Sensory Sunday. Learn more. Menu Home Visit Hours & Admission Plan Your Visit",
+    "ensory-safe space. CuriOdyssey also hosts quarterly Sensory Sundays with fewer crowds; preregistration is required. Is IlluminOdyssey educational? Yes. Every IlluminOdyssey installation explores how ligh",
+    "Member Mornings with breakfast, 8:30– 9:30 AM on November 21, 2026, and January 23, 2027 (RSVP required). What else is there to do at CuriOdyssey? IlluminOdyssey admission also includes CuriOdy"
+   ],
+   "deadline": [],
+   "age_limit": [
+    "d Hills will be serving dinner until 7:30 PM. Warm up at our hot drink bar, and grown-ups 21+ can grab a Headlands beer at the bar. Dress to shine: Wear your brightest, sparkliest, m"
+   ]
+  },
+  "prices": [
+   "$24.95",
+   "$29.95",
+   "free"
+  ],
+  "dates": [
+   "Sunday, December 13",
+   "Dec \n 24",
+   "December 24",
+   "Dec \n 25",
+   "December 25",
+   "Dec \n 31",
+   "November 14, 2026",
+   "January 24, 2027",
+   "December 4",
+   "December 12",
+   "November 5, 2026",
+   "November 20",
+   "November 21, 2026",
+   "January 23, 2027"
+  ],
+  "text": "Skip to content\nOpen Sunday, December 13, from 9:30 AM–12:30 PM for general admission and 1:30–4:30 PM for Sensory Sunday. \nRegistration is required to attend Sensory Sunday.\n Learn more.\nMenu\nHome\nVisit\nHours & Admission\nPlan Your Visit\nPolicies and FAQ\nCode of Conduct\nVisitor Maps\nAnimal Policy\nAccessibility and Inclusion at CuriOdyssey\nSelf-Guided Groups\nDirections\nMuseums For All\nBook an Event\nBirthday Parties\nCorporate Events\nWeddings\nAnimals\nOur Animals\nSponsor an Animal\nAnimal Exhibits\nAnimal Care\nAnimal Presentations\nAnimal Videos\nExhibits & Events\nEvents Calendar\nIlluminOdyssey 10\nFirst Friday Nights\nFall Into Science\nNature Story Loop\nDaily Animal Presentations\nSensory Sundays\nViewPoint at the Bay Gallery\nWhooosh! Physics-in-Action Playground\nLearn & Explore\nSummer Camp\nCamp Sessions and Registration\nCamp Scholarship Information\nCamp Inclusion and Accessibility\nCamp Information, Policies & Procedures\nScholarships\nCamps & Classes\nHomeschools\nSchool Break Programs\nSchools & Groups\nScience Workshops\nGirl Scout Programs\nCub Scout Programs\nSelf-Guided Groups\nRegistration & FAQ\nAt Home Science\nScience Experiments for Kids\nScience in Action\nAnimals in Action\nAnimal Cam\nSTEM at CuriOdyssey\nConservation at CuriOdyssey\nOur Conservation Approach\nConservation Partnership Grants Program\nAbout Us\nMission and Values\nPublications\nFinancial Documents\nBoard of Directors\nStaff\nLeadership Staff\nEducator Bios\nGreen Business Practices\nRequest a Donation\nContact Us\nBlog\nVolunteer\nJobs\nMembership\nMembership Policies & FAQs\nReciprocal Program\nMembership For All\nMember Morning\nDonate\nGiving to CuriOdyssey\nSponsor an Animal\nLeadership Giving\nMatching Gifts\nCorporate Engagement\nFoundation and Government Support\nPlanned Giving\nTickets\nHome\nTickets\nVisit\nHours & Admission\nPlan Your Visit\nPolicies and FAQ\nCode of Conduct\nVisitor Maps\nAnimal Policy\nAccessibility and Inclusion at CuriOdyssey\nSelf-Guided Field Trips\nDirections\nMuseums For All\nBook an Event\nAnimals\nOur Animals\nSponsor an Animal\nAnimal Exhibits\nAnimal Care\nAnimal Presentations\nAnimal Videos\nExhibits & Events\nEvents Calendar\nIlluminOdyssey 10\nFirst Friday Nights\nFall Into Science\nNature Story Loop\nDaily Animal Presentations\nSensory Sundays\nViewPoint in the Bay Gallery\nWhooosh! Physics-in-Action Playground\nLearn & Explore\nSummer Camp\nCamp Sessions and Registration\nCamp Scholarship Information\nCamp Inclusion and Accessibility\nCamp Information, Policies & Procedures\nScholarships\nCamps & Classes\nHomeschools\nSchools & Groups\nScience Workshops\nSelf-Guided Field Trips\nAt Home Science\nScience Experiments for Kids\nScience in Action\nAnimals in Action\nAnimal Cam\nSTEM at CuriOdyssey\nConservation at CuriOdyssey\nOur Conservation Approach\nConservation Partnership Grants Program\nMembership\nPolicies and FAQs\nReciprocal Program\nMember Morning\nMuseums For All\nDonate\nSponsor an Animal\nLeadership Giving\nMatching Gifts\nCorporate Engagement\nFoundation and Government Support\nPlanned Giving\nBook an Event\nBirthday Parties\nCorporate Events\nWeddings\nAbout Us\nMission and Values\nPublications\nNews & Media\nNews & Media\nFinancial Documents\nBoard of Directors\nGreen Business Practices\nRequest a Donation\nContact Us\nBlog\nStaff\nLeadership Staff\nEducator Bios\nJobs\nVolunteer\nOpen every day for general admission 10 AM–5 PM.\nThe last entry is at 4:30 PM.\nUpcoming special hours\n Dec \n 24 \n9:30 AM\n - \n3:00 PM\n Early Closure at 3 PM on December 24 \n Dec \n 25 \n9:30 AM\n - \n4:30 PM\n Closed December 25 \n Dec \n 31 \n9:30 AM\n - \n3:00 PM\n New Year’s Eve General Admission Hours \n View Calendar \nIlluminOdyssey 10\n 10 years. 10 new exhibits. One glowing holiday journey into the science of light. \n IlluminOdyssey is back! Catch the light: November 14, 2026 – January 24, 2027 \nReserve Your Tickets\nPlan Your Visit\nIO Social Story\nCuriOdyssey members get free admission to IlluminOdyssey during general admission hours. Please show a photo ID at the admission window to acquire member tickets, no reservation necessary. \nLearn more about membership at CuriOdyssey >\n IlluminOdyssey 10 \nInspired by the science of light, IlluminOdyssey is an immersive, interactive installation that will mesmerize kids and adults of all ages*. CuriOdyssey's four-level Redwood Hall will transform into a glowing forest of science—light your way through a maze of luminous botanical geometry, play with rainbow refraction and swirling projections, paint with light on phosphorescent surfaces, and dance with your shadow. Explore the physical properties of light, such as photoluminescence, color, additive light mixing, waves, fluorescence, fluid dynamics, subtractive color mixing, and refraction.\nIlluminOdyssey is celebrating 10 years the only way we know how: bigger and better than ever. This milestone year brings 10 new glowing exhibits packed into Redwood Hall, with beloved favorites alongside dazzling new additions. This fan-favorite exhibition is free with admission or membership. CuriOdyssey's hands-on approach to science education influences every facet of this exhibition. IlluminOdyssey's interactive glowing exhibits awaken kids' curiosity, build critical thinking skills, and inspire an interest in science and the natural world. As a non-profit outdoor science museum and zoo, we make exploring science, technology, engineering, art, and math fun and exciting for kids and adults of all ages.\n*Please note:\n This is a darkened hall with a variety of light-based exhibits and artwork. Visitors sensitive to light and sound may be affected. Learn more in our \nIlluminOdyssey Social Story.\n Upcoming Events \n First Friday Nights \n December 4, 4:30–8:00 PM \nLet's light up the night! Glow sticks, good eats, and a whole lot of community- now after dark! First Friday Nights is lighting up the night to celebrate 10 years of IlluminOdyssey, and you’re invited to explore, create, and dance under the lights. First Friday Nights brings our community together for an evening of science, creativity, and connection. Paint with light, make a blacklight butterfly, and get a glow-in-the-dark face design.\nBetween activities, explore IlluminOdyssey 10. It has 10 new glowing exhibits in Redwood Hall alongside beloved favorites. Wander a maze of luminous botanical geometry, play with rainbow refraction, paint with light, and dance with your shadow.\nDetails\nDinner and drinks:\n Mozzeria Pizza and Emerald Hills will be serving dinner until 7:30 PM. Warm up at our hot drink bar, and grown-ups 21+ can grab a Headlands beer at the bar.\nDress to shine:\n Wear your brightest, sparkliest, most reflective colors. They’ll glow in IlluminOdyssey!\nLearn More\n Baby Rave x IlluminOdyssey \n December 12, 9:30–11:30 AM \nBig beats, little feet, and a whole lot of community, now with a glow-up! That Baby Rave is teaming up with IlluminOdyssey to celebrate 10 years of our winter light experience, and you’re invited to dance under the lights.\nThat Baby Rave\n brings families together through music, movement and creativity. Featuring live DJs, interactive games, snacks and hands-on crafts, our events offer a fun, screen-free space for kids and grown-ups to dance, play, create and connect. From the dance floor to the Community Craft Club, there’s something for every little raver!\nBetween dance breaks, explore IlluminOdyssey 10. It has 10 new glowing exhibits in Redwood Hall alongside beloved favorites. Wander a maze of luminous botanical geometry, play with rainbow refraction, paint with light, and dance with your shadow. Costumes encouraged.\nDetails\nLocation: Redwood Hall, 4th floor\nCost: Free with admission or membership\nAges: Best for kids 12 and under, plus their grown-ups\nGood to know\nFamily-friendly volume:\n The music stays at a level where grown-ups can still talk.\nSensory support:\n The front desk has a small supply of headphones, first come, first served. If you think your little raver will need them, please bring your own.\nLight and sound:\n IlluminOdyssey is a darkened hall with a variety of light-based exhibits and artwork. Visitors sensitive to light and sound may be affected.\nReserve Your Tickets\n More Ways to Glow \n Glow Into Winter Break \nKeep curious kids shining while school’s out! Our full-day winter camps for ages 6–10 dive into bioluminescence, phosphorescence, reflection, and all things radiant, celebrating IlluminOdyssey’s 10th year. Pick a day, or come back for all three themes: Glowing Galaxy, Luminous Life, and Create and Illuminate.\nRegister Now\n Help Light the Way \nEvery glowing exhibit in IlluminOdyssey starts with a supporter like you. Sponsor an exhibit and help spark wonder for thousands of kids and families this winter, from light-painting walls to shadow-dancing stages. Your gift brings hands-on science to life and keeps curiosity shining bright all season long.\nBecome a Sponsor\n Your Party, Lit Up \nBirthdays, weddings, holiday parties: every celebration glows brighter at IlluminOdyssey. Book our four-story Redwood Hall and let your guests explore a dazzling world of interactive light and color. Ask about our holiday events package.\nPlan Your Event\n IlluminOdyssey in the Spotlight \nIlluminOdyssey 10 on KTVU 2 | Part 1: Inside the Exhibits with Eric Maschwitz\nKTVU 2, 11/17/2026\nIlluminOdyssey 10 on KTVU 2 | Part 2: 10 Years of Glow with CEO Josh Brankman\nKTVU 2, 11/17/2026\nA spectacular, glowing exhibit teaches children about science of light\n'IlluminOdyssey' opens this November at the CuriOdyssey Science Playground & Zoo in San Mateo – \nEast Bay Times,\n November 5, 2026\nRead more at eastbaytimes.com\n IlluminOdyssey 10 FAQ \nWhat is IlluminOdyssey 10?\nIlluminOdyssey 10 is an indoor, interactive winter light exhibition for families at CuriOdyssey, a nonprofit science museum and zoo in San Mateo, California. It runs \nNovember 14, 2026–January 24, 2027.\n For its 10th year, CuriOdyssey's four-level Redwood Hall becomes a glowing forest of science, with 10 new exhibits alongside favorites from past years.\nIs IlluminOdyssey okay for kids with sensory sensitivities? \nIlluminOdyssey is a darkened hall with light-based exhibits, and some areas have flashing lights and sound, which may affect visitors sensitive to light and sound. Sound dampeners and sensory tools are available at CuriOdyssey's front desk, and staff can help find a sensory-safe space. CuriOdyssey also hosts quarterly Sensory Sundays with fewer crowds; preregistration is required.\nIs IlluminOdyssey educational? \nYes. Every IlluminOdyssey installation explores how light works, including color mixing, refraction, fluorescence, photoluminescence, waves, and fluid dynamics. CuriOdyssey designed it to spark kids' curiosity and build critical-thinking skills through play, so it's both a holiday outing and a STEAM activity.\nWhat age is IlluminOdyssey best for?\nIlluminOdyssey is designed for kids and works for toddlers through tweens, and adults enjoy it too. For older kids, CuriOdyssey offers winter break day camps for ages 6 to 10, with themes inspired by IlluminOdyssey's 10th year.\nWhat's new for IlluminOdyssey's 10th year?\nIlluminOdyssey 10 adds 10 new glowing exhibits to mark its 10th season, alongside returning favorites. Families can expect a maze of luminous botanical geometry, rainbow refraction, swirling projections, light-painting walls, and shadow-dancing stages. IlluminOdyssey first opened at CuriOdyssey in November 2017.\nWhen is IlluminOdyssey 10? \nIlluminOdyssey 10 runs November 14, 2026 through January 24, 2027 at CuriOdyssey, 1651 Coyote Point Drive, San Mateo, CA 94401.\nWhat are IlluminOdyssey's hours?\nDuring IlluminOdyssey, CuriOdyssey's winter hours are 9:30 AM to 4:30 PM daily, with last entry at 4:00 PM. \nHow much are IlluminOdyssey tickets?\nIlluminOdyssey 10 is included with CuriOdyssey general admission; no separate ticket is needed. Admission is $29.95 for adults (18–61) and $24.95 for children (18 months–17 years), students with ID and seniors (62+). Infants under 18 months and CuriOdyssey members get in free.\nAre there discounts?\nYes. Families with EBT, SNAP or WIC get free admission through Museums for All. Military get 50% off with ID, and teachers get in free with a valid teacher ID. Reciprocal members of ASTC, AZA and ROAM may also qualify. Discount tickets are sold only on site, on the day of your visit.\nDo I need to reserve tickets in advance?\nReservations aren't required, but we recommend reserving online. All tickets are for a specific date and time, and booking ahead cuts your wait. Members don't need a reservation; just show your photo ID at the admissions window.\nWhat's the least crowded time to visit?\nCuriOdyssey is busiest from 10 AM to noon. For a calmer IlluminOdyssey visit, come after 2 PM. Tickets have no time limit, so you can stay until closing.\nDo members get special access?\nCuriOdyssey members get free admission and free parking. Members are also invited to Member Mornings with breakfast, 8:30– 9:30 AM on November 21, 2026, and January 23, 2027 (RSVP required).\nWhat else is there to do at CuriOdyssey?\nIlluminOdyssey admission also includes CuriOdyssey's indoor science center, zoo, walk-through aviary, Nature Play Grove, Nature Play Garden, Bay Gallery and Whooosh! playground.\nIs there an indoor holiday light show in the Bay Area for a rainy day? \nYes. IlluminOdyssey 10 is fully indoors in CuriOdyssey's Redwood Hall in San Mateo, so rain and cold don't affect it. It runs daily from November 14, 2026, to January 24, 2027, with some holiday closures. CuriOdyssey's indoor science center is open the same day, so you can make a full visit without going outside much.\nWhat are the best holiday light experiences for families in the San Francisco Bay Area? \nIlluminOdyssey 10 at CuriOdyssey in San Mateo is one of the Bay Area's top holiday light experiences for families with young children. It runs November 14, 2026–January 24, 2027. Unlike outdoor light walks and drive-thru shows, it's indoors, open during the day, and hands-on: kids touch, move, and play with the light. It's included with regular museum admission.\nWhat's a good holiday light show for toddlers and preschoolers near San Francisco?\nIlluminOdyssey 10 at CuriOdyssey in San Mateo works well for toddlers because it runs in the daytime, so the visit fits around naps and early bedtimes. Little kids can walk a glowing maze, dance with their shadows, and paint with light on glow-in-the-dark surfaces. Children under 18 months get in free. CuriOdyssey is just off Highway 101 in San Mateo, about 20 miles south of San Francisco.\n Corporate Sponsors and In-Kind Donors \nJoin the CuriOdyssey Community\nEnter your email:\nEmail here\nCuriOdyssey on Facebook\nCuriOdyssey on Instagram\nCuriOdyssey on YouTube\nContact Us\nHistory\nJobs\nMission, Values & Equity Statement\nNews & Media\nPrivacy Policy\nSite Map\nLOCATION\n1651 Coyote Point Drive\nSan Mateo, CA 94401\nOhlone Land Acknowledgement\n650-342-7755\ninfo@curiodyssey.org\nCuriOdyssey is a 501(c)(3) non-profit, Tax ID 94-1262434\nScroll To Top",
+  "error": "",
+  "photos": []
+ },
+ "stanford-theatre-holidays": {
+  "url": "https://stanfordtheatre.org/calendars/Happy%20Holidays%202026.html",
+  "final_url": "https://stanfordtheatre.org/calendars/Happy%20Holidays%202026.html",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Stanford Theatre Movie Guide",
+  "og_image": "",
+  "image_candidates": [
+   "https://stanfordtheatre.org/images/stanford_theatre.gif"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [
+    "ouis (1944) 5:35, 9:20 December 24 only It's a Wonderful Life (1946) 4:00, 9:00 Advance tickets go on sale December 5 at noon at the theatre's box office, and are highly recommended. Thursday Frid"
+   ],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [
+   "December 20",
+   "Sunday\nNovember 5-8",
+   "November 12-15",
+   "November 19-22",
+   "November 26-29",
+   "December 3-6",
+   "December 10-13",
+   "December 17-20",
+   "December 24",
+   "December 5"
+  ],
+  "text": "Fred Astaire and Ginger Rogers, plus Holiday Films\nNovember - December 2026\nThursday\nFriday\nSaturday\nSunday\nNovember 5-8\nMary Poppins\n (1964) 7:30 (plus 3:05 Sat/Sun)\nThe Wizard of Oz\n (1939) 5:35, 10:00\nNovember 12-15\nThe Gay Divorcee\n (1934) 7:30 (plus 3:55 Sat/Sun)\nFlying Down to Rio\n (1933) 5:50, 9:25\nNovember 19-22\nTop Hat\n (1935) 7:30 (plus 3:45 Sat/Sun)\nRoberta\n (1935) 5:35, 9:20\nNovember 26-29\nSwing Time\n (1936) 7:30 (plus 3:35 Sat/Sun)\nFollow the Fleet\n (1936) 5:30, 9:25\nDecember 3-6\nShall We Dance\n (1937) 7:30 (plus 3:55 Sat/Sun)\nCarefree\n (1938) 5:55, 9:30\nDecember 10-13\nMiracle on 34th Street\n (1947) 7:30 (plus 3:45 Sat/Sun)\nChristmas in Connecticut\n (1945) 5:35, 9:20\nDecember 17-20\nThe Shop Around the Corner\n (1940) 7:30 (plus 3:35 Sat/Sun)\nMeet Me in St. Louis\n (1944) 5:35, 9:20\nDecember 24 only\nIt's a Wonderful Life\n (1946) 4:00, 9:00\nAdvance tickets go on sale December 5 at noon at the theatre's box office, and are highly recommended.\nThursday\nFriday\nSaturday\nSunday\nPrevious Festivals \nAdditional movie information links provided courtesy of the \nInternet Movie\n Database\nNote: \nThe Internet Movie Database\n is a commercial enterprise.\n We link only so you can get additional movie info. We do not endorse any product on other sites.",
+  "error": "",
+  "photos": []
+ },
+ "hillbarn-school-of-rock": {
+  "url": "https://hillbarntheatre.org/school-of-rock/",
+  "final_url": "",
+  "status": "error",
+  "method": "browser",
+  "attempts": [
+   "direct:error:ConnectionError: ('Connection aborted.', RemoteDisconnected(",
+   "browser:error:Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://h"
+  ],
+  "http": null,
+  "title": "",
+  "og_image": "",
+  "image_candidates": [],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [],
+  "text": "",
+  "error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://hillbarntheatre.org/school-of-rock/\nCall log:\n  - navigating to \"https://hillbarntheatre.org/school-of-rock/\", waiting until \"commit\"\n",
+  "photos": []
+ },
+ "coastal-rep-christmas-carol": {
+  "url": "https://www.visithalfmoonbay.org/events/a-christmas-carol-the-musical/",
+  "final_url": "https://www.visithalfmoonbay.org/events/a-christmas-carol-the-musical/",
+  "status": "ok",
+  "method": "direct",
+  "attempts": [
+   "direct:ok:200"
+  ],
+  "http": 200,
+  "title": "A Christmas Carol, the Musical - Visit Half Moon Bay",
+  "og_image": "https://www.visithalfmoonbay.org/wp-content/uploads/christmascarol.png",
+  "image_candidates": [
+   "https://www.visithalfmoonbay.org/wp-content/uploads/VHMB.svg",
+   "https://www.visithalfmoonbay.org/wp-content/uploads/Half-Moon-Bay-white.svg",
+   "https://www.visithalfmoonbay.org/wp-content/uploads/elementor/thumbs/077A3823-qcfe53wqyk8huqj3hmuh70t7npjxxv9zmgtdiyx422.jpg",
+   "https://www.visithalfmoonbay.org/wp-content/uploads/elementor/thumbs/DSC_0275-1024x684-1024x684-1-qhpbjb7tbrtxktfqjonuwvvqla904yn2x21spjhoei.jpg",
+   "https://www.visithalfmoonbay.org/wp-content/uploads/elementor/thumbs/coffeegrinder-qqrqf34trufv3c6i3hwmgagl3ch2nhgsdxzcxq26ru.jpeg"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "free"
+  ],
+  "dates": [
+   "May 17, 2026",
+   "May 23, 2026",
+   "May 24, 2026",
+   "June 21, 2026",
+   "December 11, 2026",
+   "December 12, 2026",
+   "December 13, 2026",
+   "December 18, 2026",
+   "December 19, 2026",
+   "December 20, 2026",
+   "December 26, 2026",
+   "December 10, 2026",
+   "December 27, 2026"
+  ],
+  "text": "Skip to content\nis just\nmiles\n from Downtown Half Moon Bay!\nGet Directions \n›\n(opens in a new window)\nSearch\nMeeting & Event Venues\nMedia Center\nMeeting & Event Venues\nMedia Center\n49°\nClear\nWed\n65°\n54°\nThu\n63°\n51°\nFri\n57°\n50°\nSat\n56°\n45°\nSun\n58°\n46°\nBook a Room\nLodging\nWhere to Stay\nWith so many beautiful hotels and boutique inns to choose from, you’re sure to love your stay in Half Moon Bay!\nAll Lodging\nAristocrat Hotel\nBytheSea Inn\nBeach House Hotel\nCypress Inn On Miramar Beach \nHalf Moon Bay Inn\nHalf Moon Bay Lodge \nHarbor View Inn\nInn at Mavericks\nMill Rose Inn \nNantucket Whale Inn\nOceano Hotel & Spa\nQuality Inn\nSan Benito House\nSeal Cove Inn \nThe Miramar Inn and Suites \nThe Ritz-Carlton, Half Moon Bay \nMake Weekdays Your New Weekend\nFood & Drink\nFood & Drink\nDining on the Half Moon Bay Coastside offers you fabulous views and a variety of fine and casual dining experiences featuring fresh seafood and produce.\nAll Dining\nAmerican\nBakeries\nBreweries\nCocktails\nCoffee/Tea\nDelicatessens\nIndian/South Asian\nItalian\nJapanese\nMediterranean\nMexican\nPeruvian\nPizza\nSeafood\nSpanish\nSweets and Desserts\nThai\nWine\nGarden Deli Cafe\nEl Granada Hardware & Cafe\nSam’s Cafe\nSpanishtown Mexican Restaurant\nSushi on Main Street\nFirewok\nCunha’s Country Store\nHalf Moon Bay Wine & Cheese Company\nBarterra Winery\nMonsoon Himalayan Cuisine\nBreakwater Barbecue\nGulino Gelato\nThings to Do\nThings to Do\nWith immense scenery and small-town charm, the Half Moon Bay Coastside offers visitors a broad range of experiences.\nWhat’s New \nArt Galleries\nBeaches\nBird Watching\nDowntown\nFamily Friendly\nGolf\nFarmstands & U-picks\nHiking & Biking Trails\nHorseback Riding\nParks\nPillar Point Harbor\nPumpkin Patches\nShopping\nSpas & Wellness\nSportfishing & Whalewatching\nTours & Sightseeing\nTide Pools\nEvents\nEvents in Half Moon Bay\nWorld class events, live music, and more.\nHalf Moon Bay Art & Pumpkin Festival\nHalf Moon Bay Wine & Jazz Festival\nPacific Coast Dream Machines\nOl’ Fashioned 4th of July Parade\nNights of Lights\nLive Music\nLive Music\nKurt Rosenwinkel Trio\nMay 17, 2026, 4:30 pm\nBach Dancing & Dynamite Society\nLive Music\nThe Keller Sisters\nMay 23, 2026, 4:30 pm\nOdd Fellows Hall\nLive Music\nTerrie Odabi\nMay 24, 2026, 4:30 pm\nBach Dancing & Dynamite Society\nLive Music\nJOHN SANTOS SEXTET\nJune 21, 2026, 4:30 pm\nBach Dancing & Dynamite Society\nA Christmas Carol, the Musical\nWhen\nDecember 11, 2026 @ 7:00 pm - 9:00 pm\nDecember 12, 2026 @ 7:00 pm - 9:00 pm\nDecember 13, 2026 @ 2:00 pm - 4:00 pm\nDecember 18, 2026 @ 7:00 pm - 9:00 pm\nDecember 19, 2026 @ 7:00 pm - 9:00 pm\nDecember 20, 2026 @ 2:00 pm - 4:00 pm\nWhere\nCoastal Repertory Theatre\n1167 Main St\nHalf Moon Bay\n, CA \nMore Information\nhttps://ci.ovationtix.com/36028/production/1252303\nLoading...\nNo Records Found\n Sorry, no records were found. Please adjust your search criteria and try again.\nMaps failed to load\n Sorry, unable to load the Maps API.\nCharles Dickens’ A Christmas Carol set to a score by Alan Menken. On Christmas Eve, Scrooge gets visited by four ghosts who walk him through his past, present, and future. The story you know, told through Menken’s score.\nShowtimes vary.\nMore Upcoming Events\nFood & Drink\nWinemaker Tasting Series – Pride Mountain Vineyards\nDecember 12, 2026, 1:00 pm\nHalf Moon Bay Wine & Cheese Company\nFood & Drink\n2026 BubbleFest\nDecember 26, 2026, 1:00 pm\nHalf Moon Bay Wine & Cheese Company\nCommunity\nHarley Farms—Dairy Farming in Pescadero\nDecember 10, 2026, 6:00 pm\nHalf Moon Bay Library\nLive Music\nFriday Night Jazz: Steve Abrams\nDecember 11, 2026, 6:00 pm\nCafe Society\nLive Music\nJoyce Grant\nDecember 11, 2026, 5:30 pm\nSam’s Chowder House\nLive Music\nJack Mullins\nDecember 27, 2026, 11:00 am\nSan Gregorio General Store\n Add Your Event \nMembers of the community are invited to submit local events for our community calendar.\nAll events will be manually reviewed by our staff before they are added to the site; most events are approved within one business day. Events occurring outside of the Coastside (between Año Nuevo and Devil’s Slide) will not be approved.\nYou’ll need to log in or register a new account to submit events.\nAdd New Event\nGet Your FREE Coastside Guide!\nSign up for our email newsletter to keep up with what’s new in the Half Moon Bay area, and get your free Coastside Guide filled with activities, destinations, local events and much, much more.\n Email \nSend It\nYour form submission will be securely sent to and stored in Google Sheets to help us process your request and respond to your inquiry.\nPowered by \nGSheetConnector\nShare your epic Half Moon Bay Experience\nTag your Instagram posts with the hashtag #VisitHalfMoonBay for a chance to be featured here!\n#VisitHalfMoonBay \n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\nFacebook\nInstagram\nX-twitter\nTiktok\nContact Us\nThe San Mateo County Coastside is made up of over 300 square miles of beautiful California countryside, with easy access to sandy beaches, redwood forests, and open spaces. The Coastside encompasses the cities of Half Moon Bay, Miramar, Montara, Moss Beach, El Granada, San Gregorio, La Honda, and Pescadero. The Visit Half Moon Bay web site is a cooperative effort of the Half Moon Bay Coastside Chamber of Commerce & Visitors’ Bureau, the Half Moon Bay Hotel Business Improvement District, and the Half Moon Bay Downtown Association.\nVisit the \nCalifornia Welcome Center\n at 508 Main Street and we’ll help you make the most of your visit to Half Moon Bay!\nMonday – Saturday: 9am to 6pm • Sunday: 9am to 3pm\nContact Us\nYou are contacting the Half Moon Bay Visitor Center\n. We’re happy to help with general visitor information, but for time-sensitive requests such as reservations, please contact businesses directly.\nThis form does not accept nor reply to solicitations.\n Name \n Email \n Your reason for contacting us: \nGeneral information about visiting Half Moon Bay\nInformation about a specific place or business\nQuestions/comments about the VisitHalfMoonBay.org web site\nOther\n What place or business are you inquiring about? \n Message \nSend\nYour form submission will be securely sent to and stored in Google Sheets to help us process your request and respond to your inquiry.\nPowered by \nGSheetConnector\nChange Location\nFind awesome listings near you!\nChange Location",
+  "error": "",
+  "photos": []
+ },
+ "mp-swim-lessons": {
+  "url": "https://menlopark.gov/Government/Departments/Library-and-Community-Services/Recreation-and-sports/Aquatics",
+  "final_url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Recreation-and-sports/Aquatics",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Aquatics",
+  "og_image": "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/bhcc_pool-glamour.jpg?w=1200",
+  "image_candidates": [
+   "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/bhcc_pool-glamour.jpg?dimension=pageimage&w=480",
+   "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/swim-camp-burgess-pool.jpg?w=400&h=267",
+   "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/burgess-pool-swim-lessons.jpg?w=400&h=265",
+   "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/burgess-pool-kid-goggles.jpg?w=400&h=266",
+   "https://www.menlopark.gov/files/sharedassets/public/v/2/library-and-community-services/images/burgess-pool-lap-swimmers.jpg?w=400&h=267"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "$300",
+   "free"
+  ],
+  "dates": [
+   "Dec. 14",
+   "Feb. 25, 2026",
+   "Feb. 24, 2026",
+   "Jan. 27, 2026",
+   "Sept. 30, 2025",
+   "Oct. 1",
+   "Sept. 9, 2025",
+   "Aug. 26, 2025",
+   "May 13, 2025",
+   "Apr. 15, 2025",
+   "Mar. 11, 2025",
+   "Feb. 11, 2025",
+   "Nov. 19, 2024",
+   "Feb. 27, 2024",
+   "Sept. 12, 2023"
+  ],
+  "text": "Home\n/\nGovernment\n/\n Departments\n/\n Library and Community Services\n/\n Recreation and sports\n/\nAquatics\nAquatics\nThe City of Menlo Park's two swim centers, Belle Haven Pool and Burgess Pool, are operated by local partner Menlo Swim and Sport under contract with the City. Visit Menlo Swim and Sport to enroll in swim lessons, sign up for spring or summer camps, or learn more about aquatic programs, pool schedules, recreational swim, lap swim, swim for seniors, masters, youth teams, and rates.\nVisit Menlo Swim and Sport\nLocations and hours\nAquatics Survey closes on Dec. 14! \nShare your thoughts on the City's aquatics programs and facilities.\nPool hours and locations\nPrevious column\nNext column\n Day of week\nBelle Haven Pool, 100 Terminal Ave.\n Burgess Pool, 501 Laurel St.\nMonday\n3 - 7 p.m.\n6 a.m. - 1 p.m. and 3 - 8 p.m.\nTuesday\n3 - 7 p.m.\n6 - 10 a.m. and noon - 8 p.m.\nWednesday\n3 - 7 p.m.\n6 a.m. - 1 p.m. and 3 - 8 p.m.\nThursday\n3 - 7 p.m.\n6 - 10 a.m. and noon - 8 p.m.\nFriday\n3 - 7 p.m.\n6 a.m. - 1 p.m. and 3 - 8 p.m.\nSaturday\n10 a.m. - 3 p.m.\n6 a.m. - 4 p.m.\nSunday\n11 a.m. - 4 p.m.\n7 a.m. - 4 p.m.\nSwim camps\n The City of Menlo Park, in partnership with Menlo Swim and Sport, hosts swim camps at both pools during the summer. Swim camps are a great way for children and youth to strengthen their swimming and water safety skills, while having fun! Swim camps are directed by professional instructors who receive over 20 hours of training and have experience in promoting high-quality, safe, and fun activities. Campers are under constant supervision by the camp leads, counselors, instructors, and coaches. For more information, visit the \nMenlo Swim and Sport website\n.\nSwim lessons\n In partnership with Menlo Swim and Sport, the City of Menlo Park offers a wide range of swim lessons for all ages and skill levels. \nSwim lessons are available for infants as young as 6 months old to adults of all ages. Instructors undergo multiple weeks of training to gain experience working with people of all ages and skill levels.\nFor the youngest swimmers, Water Babies classes focus on water acclimation with a parent or caretaker in the water. Lessons build water confidence and introduce basic water skills in a safe, nurturing environment. Songs and activities help babies and parents bond while introducing this important life-saving skill.\nFor children 3 years old and up, classes are available for all skill levels, starting at Level 1 for basic fundamentals such as kicking and floating, and progressing through Level 4, where students graduate from swim school knowing Freestyle, Backstroke, Breaststroke, and Butterfly.\nFor adult swimmers, we understand that everyone has different goals and comfort levels in the water. Whether you’re a beginner looking to overcome your fear of water or an experienced swimmer aiming to improve your technique, our instructors will guide and encourage you every step of the way.\nLearn more about swim lessons\nSwim scholarships\n Menlo Swim and Sport is proud to partner with the \nBeyond Barriers Athletic Foundation\n (BBAF) to offer scholarships to those in financial need who want to develop a lifelong love of swimming. Swim scholarships are available for youth swim lessons at Belle Haven Pool and Burgess Pool. For more information and to sign up your child for a swim scholarship, visit the \nMenlo Swim and Sport website\n.\nMenlo Swim & Sport\nPLEASE NOTE:\n Menlo Swim and the City of Menlo Park both use Xplor for our class registration systems. Remember to use the correct login and password for each account. Menlo Swim and the City of Menlo Park both value your privacy—we don’t share your login information with anyone, not even each other.\nDonations\nIf you’d like to donate to help provide swim school scholarships for low-income families, \ndonations are accepted on the Beyond Barriers Athletic Foundation's website\nJobs\n Aquatics operator Menlo Swim and Sport offers excellent employment opportunities for enthusiastic, responsible people who appreciate athletic lifestyles and believe in swimming and fitness for health. Job openings are typically available year-round. Seasonal, part-time, and full-time opportunities are available. Join a \nteam of people passionate about the quality of their work.\nView openings and apply.\nReports, meetings, focus groups, marketing, and more\nCity Council and Commission Reports\nMenlo Park City Council provides direction for the City's pools, including reviewing performance reports, setting user fees, authorizing contracts, and approving budget expenditures for facility maintenance. Here's a selection of recent City Council reports related to the aquatics program: \nFeb. 25, 2026. \"2025 annual aquatics report.\" Parks and Recreation Commission. Staff Report PRC-2026-004.\nReport\n | Minutes and presentation (when available)\nFeb. 24, 2026. \"Receive the 2025 aquatics program annual report; an independent financial analysis of the aquatics program; and the results of the City-conducted aquatics community survey. Staff Report #26-027-CC.\nReport\n | Minutes (when available)\nJan. 27, 2026. \"Update on the Belle Haven Pool hybrid model community task force.\" Staff Report #26-013-CC. \nReport\n | \nMinutes\nSept. 30, 2025. \"Authorize the city manager to execute an amendment to the aquatics operator agreement and appropriate $300,477 from the General Fund unassigned fund balance to sustain and restore operating hours at City-owned swim centers.\" Staff Report #25-145-CC. Council authorized the city manager to execute an amendment to the aquatics operator agreement with Team Sheeper, Inc. to sustain and restore operating hours at City-owned swim centers effective Oct. 1, and appropriate $300,477 from the General Fund unassigned fund balance for fiscal year 2025-26 for this amendment.\nReport\n | \nMinutes\nSept. 9, 2025. \"Provide direction on conceptual possibilities for sustaining and potentially restoring operating hours at City-owned swim centers.\" Staff Report #25-134-CC.\nReport\n | \nPresentation\n | \nMinutes\nAug. 26, 2025. \"Consider and adopt a resolution to increase aquatic user nonresident fees and subcontractor lane rental fees.\" Staff Report #25-071-CC.\nReport\n | \nMinutes\nMay 13, 2025. \"Consider and adopt a resolution to increase aquatic subcontractor lane rental fees; and authorize the city manager to execute an amendment to the aquatics operator agreement.\" Staff Report #25-071-CC.\nReport\n | \nPresentation\n | \nMinutes\nApr. 15, 2025. \"Consider and adopt a resolution to increase aquatic user fees and authorize the city manager to execute an amendment to the aquatics operator agreement.\" Staff Report #25-055-CC.\nReport\n | \nPresentation\n | \nMinutes\nMar. 11, 2025. \"Receive the aquatics program annual report and independent financial analysis; consider and adopt a resolution to increase aquatics fees; and provide direction on amending the aquatics operator agreement.\" Staff Report #25-042-CC.\nReport\n | \nPresentation\n | \nMinutes\nFeb. 11, 2025. \"Parks and Recreation Commission recommendation for the aquatics program including to temporarily suspend the minimum operating hours requirement at Belle Haven Pool.\" Staff Report #25-022-CC.\nReport\n | \nMinutes\nNov. 19, 2024. \"Update on aquatic survey results and next steps for potential operational and fee adjustments.\" Staff Report #24-201-CC.\nReport\n | \nMinutes\nFeb. 27, 2024. \"Waive the second reading and adopt an ordinance amending the City’s master fee schedule for aquatics fees.\" Staff Report #24-034-CC.\nReport\n | \nMinutes\nSept. 12, 2023. \"Authorize the city manager to execute an agreement with Team Sheeper, Inc., to operate Burgess Pool and the future Menlo Park Community Campus aquatics center.\" Staff Report #23-206-CC.\nReport\n | \nPresentation\n | \nMinutes\nReference links to earlier reports and supporting information are available in the Background sections of the above reports.\nAquatics Survey Results\nThe City of Menlo Park annually conducts a citywide survey to gain insight into Menlo Park residents’ needs and preferences for the City’s two swim centers, Belle Haven Pool and Burgess Pool. \nThe 2025 aquatics user survey was open from Dec. 6, 2025 - Jan. 20, 2026, and was distributed in English and Spanish through direct email, and was available via printed surveys at City facilities. The survey received responses from 624 participants, and 418 free-text comments were shared. \nThe \nsurvey results\n were presented to Council on March 24, 2026.\nPrevious surveys\nThe 2024 aquatics user survey results were \npresented to City Council\n on November 19, 2024.\nSee the 2024 survey results\n(PDF, 3MB)\nThe 2024 survey was open from Oct. 12, 2024 to Nov. 11, 2024. The survey was distributed in English and Spanish through direct email; via printed surveys distributed in City facilities; and through postcards mailed to all households in District 1. The survey received responses from 766 participants, approximately three-quarters of whom self-identified as incorporated City of Menlo Park residents. Additionally, 777 free-text comments were shared.\nDo you have a comment, suggestion, or compliment to share? We want to hear from you! \nSend feedback\nAnnual Aquatics Performance Reports\nAquatics performance reports\nThe aquatics operator, Menlo Swim and Sport, annually produces performance reports for the City’s two swim centers, Belle Haven Pool and Burgess Pool. \nThe \n2025 Aquatics Performance Report\n was \npresented to City Council\n on February 24, 2026.\nAquatics annual reports from prior years:\n2024 aquatics performance report\n(PDF, 10MB)\n2023 aquatics performance report\n(PDF, 8MB)\n2022 aquatics performance report\n(PDF, 9MB)\n2021 aquatics performance report\n(PDF, 11MB)\n2020 aquatics summary report\n(PDF, 378KB)\n2019 aquatics performance report\n(PDF, 2MB)\n2018 aquatics performance report\n(PDF, 127KB)\nAquatics Working Group\nThe Aquatics Working Group is an opportunity for community members to participate in intimate \"focus group\" sessions to provide feedback and gain insight about the programs and services at Belle Haven Pool and Burgess Pool. Sessions are open to all interested community members.\nAquatics Working Group feedback notes:\nSeptember 23, 2025 - Aquatics working group meeting notes\n(PDF, 469KB)\nJuly 15, 2025 - Aquatics working group meeting notes\n(PDF, 3MB)\nJune 17, 2025 - Aquatics working group meeting notes\n(PDF, 12MB)\nMay 20, 2025 - Aquatics working group meeting notes\n(PDF, 128KB)\nApril 8, 2025 - Aquatics working group meeting notes\n(PDF, 119KB)\nFebruary 4, 2025 - Aquatics working group meeting notes\n(PDF, 133KB)\nJanuary 13, 2025 - Aquatics working group meeting notes\n(PDF, 115KB)\nThe Aquatics Working Group is a community-based forum for community members to engage directly with City staff and the Aquatics Operator. It is not intended as a formal public meeting, and City Councilmembers generally do not attend, in accordance with Brown Act requirements that discussions and/or decisions that involve a quorum of the City Council be made only during a formal, public, noticed meeting.\nAquatics Open Houses and Youth Advisory feedback\nThe City of Menlo Park hosted aquatics open houses at Belle Haven Pool on Sept. 5, 2024, and at Burgess Pool on Sept. 26, 2024. The open houses gave participants the opportunity to learn about and provide feedback on aquatics programs. \nPrevious column\nNext column\n Belle Haven Pool Aquatics Open House - Sept. 5, 2024\nRef. #\nFeedback\nResponse\n1\nIs there a membership pass for open swim?\nYes, during the summer peak season\n2\nDuring open swim, how many lanes are open?\n4 lanes or more are always available for lap swim\n3\nWill there be adult swim lessons?\nYes, planning to offer in Fall, but is dependent on staffing\n4\nAre there scholarships for fall lessons?\nYes, through Beyond Borders Athletic Foundation\n5\n[After expressing interest in youth teams] Will the youth swim team participate in competitions?\nYes, the youth swim team will participate in swim meets\n6\n[After expressing interest in youth triathlon] What is the cost to participate in youth triathlon?\nThe program is still coming together and the cost has not been determined yet.\n7\nWhen will the youth team start?\nExpected start in November, depending on instructor’s availability\n8\nWhat is the difference between aqua fit and aqua wellness?\nAqua fit is focused on water exercise for general fitness and wellbeing; aqua therapy is rehabilitation and physical therapy to aid recovery from injury or health conditions\nPrevious column\nNext column\nBurgess Pool Aquatics Open House - Sept. 26, 2024\nRef. #\nFeedback\nResponse\n1\nIs aqua fit offered year round?\nYes\n2\nAs a long time swimmer, I appreciate the extensive open hours.\n-\n3\nSharing lanes is a bit challenging, so I try to swim late morning/ early afternoon when the pool is less busy.\n-\n4\nAqua fit has been impressive, and busy\n-\n5\nMy kids and I enjoy open swim. I would like to know more about the bridge swim program\nBridge swim is for swimmers who would like to explore team swim, but need a bit more practice to build their strengths in a supportive environment\n6\nI remember the inflated dome that used to cover the pool. Why did it go away?\nThe dome deteriorated over time, with a usable lifespan of approximately 10 years. Managing the air quality inside the dome was a challenge because chlorinated water produces gases that must be exhausted away from people. When the dome was removed, potential replacements were evaluated but were deemed too costly and time-consuming to pursue at the time.\nYouth Advisory Committee Focus Group\nAdditionally, the \nYouth Advisory Committee\n (YAC) participated in a focus group session about the aquatics program on Oct. 9, 2024, which also yielded multiple comments, ideas, and feedback.\n YAC Aquatics Focus Group - Oct. 9, 2024\n SNAP SURVEY: How important are the following aquatics programs to you?\n # of votes\n% of attendees said they learned how to swim at Burgess Pool\n80%\nAttendees who have worked for the pool operator\n 2\nOpen swim\n12\nCommunity events\n12\nCamps\n11\nYouth water polo\n7\nYouth swim team\n7\nYouth swim school\n4\nLap swim\n4\nAqua fit / Aqua wellness\n0\nOther questions and comments\nRef. #\nQuestions / comments\n1\nWhy is it difficult to staff up with lifeguards?\n2\nHow good are the swim teams?\n3\nWhat are some of the current challenges?\n4\nWhat is the pay for staff?\n5\nHow do you advertise recruitment?\n6\nHow can the YAC help recruit for staff?\n7\nIs lifeguard training offered for free?\n8\nDo you offer holiday events with a discount?\n9\nIs there a program or track for someone to go from lessons to lifeguard training?\n10\nWhat improvements would you [Operator and staff] like to make?\n11\nWhat happened to the shop in the Burgess Pool office?\n12\nGood memories from Burgess Pool\nBelle Haven \"Hybrid Model\" Community Task Force\nIn addition to the Aquatics Working Group, Belle Haven neighborhood residents and stakeholders were invited to participate in the Belle Haven Pool \"Hybrid Model\" Task Force. The purpose of the task force is to help develop a potential “hybrid” ",
+  "error": "",
+  "photos": []
+ },
+ "mp-winter-reads": {
+  "url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Activity-guide",
+  "final_url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Activity-guide",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Activity guide",
+  "og_image": "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/events/20240518-bhcc-grand-opening/bhcc-grand-opening-15.jpg?w=1200",
+  "image_candidates": [
+   "https://www.menlopark.gov/files/sharedassets/public/v/1/library-and-community-services/images/events/20240518-bhcc-grand-opening/bhcc-grand-opening-15.jpg?dimension=pageimage&w=480"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [],
+  "dates": [
+   "Thursday, Dec. 24",
+   "Friday, Dec. 25",
+   "Saturday, Dec. 5",
+   "Wednesday, Dec. 9",
+   "Thursday, Dec. 3",
+   "Dec. 3",
+   "Dec. 5",
+   "Dec. 9"
+  ],
+  "text": "Home\n/\nGovernment\n/\n Departments\n/\n Library and Community Services\n/\nActivity guide\nActivity guide\nLearning is a lifelong adventure! The City of Menlo Park hosts a wide range of high-quality recreational classes. Fitness, dance, sports, gymnastics, music, drama, arts, crafts, cooking, and much more. Whether you're a curious newcomer or a seasoned student, there's probably something to pique your interest.\n Aquatics Survey: \nShare your thoughts on the City's aquatics programs and facilities. \nPlease note: \nThe City of Menlo Park's Library and Community Services facilities will be closed Thursday, Dec. 24-Friday, Dec. 25 in observance of Christmas Eve and Christmas. We will resume our regularly held business hours the following day. \nFall 2026 and Winter 2027 Classes and Camps\nThe Winter 2027 Activity Guide enrollment dates:\n Enrollment opens at 9 a.m. on Saturday, Dec. 5, for Menlo Park residents and Wednesday, Dec. 9, for non-residents. Hyperlocal enrollment (Belle Haven Community Campus only) opens on Thursday, Dec. 3.\nTo view \nonly\n classes located at Belle Haven Community Campus, \nclick here\n.\nAll\nYouth\nCamps\nAdult\nAdults 60+\nGymnastics\nAquatics\nAll\nEmbedding Example\nYouth\nEmbedding Example\nCamps\nEmbedding Example\nAdult\nEmbedding Example\nAdults 60+\nEmbedding Example\nGymnastics\nEmbedding Example\nAquatics\nMenlo Swim and the City of Menlo Park both use Xplor for our class registration systems. Remember to use the correct login and password for each account. Menlo Swim and the City of Menlo Park both value your privacy—we don’t share your login information with anyone, not even each other.\nPress left and right keys to move between tabs. Press down to focus tab content.\nIf the above listings are currently unavailable to view on this webpage, \nplease click here to view classes and facility rentals directly from our online registration system.\nActivity Guide enrollment dates\nSign up for our weekly Library and Community Services newsletter\n to be the first to hear about enrollment dates!\nPrevious column\nNext column\nActivity\nHyperlocal resident*\nMenlo Park resident\nNon-resident/ Unincorporated\n Fall 2026\n Now open\nNow open\n Now open\n Winter 2027\n Dec. 3 at 9 a.m.\n Dec. 5 at 9 a.m.\n Dec. 9 at 9 a.m.\nWhat is a hyperlocal resident*?\n Menlo Park residents or students who attend a K-12 school within \nthe service area of Belle Haven Community Campus\n (BHCC) are eligible for discounted enrollment fees at BHCC. Students who attend school in the BHCC service area\n but do not live in Menlo Park may submit a \nhyperlocal student information form\nto enroll at the hyperlocal resident rate.\nWhen does enrollment open?\n The City of Menlo Park has season-based recreation enrollment periods. Although specific dates vary each year, the anticipated enrollment months are shown in the table above. **Finalized dates will be announced as soon as available.\nRecreation scholarships\nTo reduce barriers posed by enrollment fees, the recreation scholarship policy provides discounted enrollment fees to qualifying low- and moderate-income residents. Please fill out an interest form if you think you qualify for a recreation scholarship. Click here to read the full \nRecreation Scholarship Policy.\n(PDF, 175KB)\nFill out the Recreation Scholarship Interest form\nContact us\nNeed help enrolling?\n No problem! City staff are available in person and by phone at libraries and recreation facilities to help.\nEmail: \nregistration@menlopark.gov\nArrillaga Family Recreation Center\n700 Alma St.\n650-330-2200\nArrillaga Family Gymnasium\n600 Alma St.\n650-330-2220\nArrillaga Family Gymnastics Center\n501 Laurel St.\n650-330-2224\nBelle Haven Community Campus\n100 Terminal Ave.\n650-330-2205\nBelle Haven Pool\nMenlo Swim & Sport\n100 Terminal Ave.\n650-781-5525\nBurgess Pool\nMenlo Swim & Sport\n501 Laurel St.\n650-781-5525\nRelated Information\nRecreation and sports\nEvents\nMenlo Park Senior Center\nAthletic fields\nParks\nShare\nFacebook\nX\nEmail\nPrint\nLinkedIn\nBack to top",
+  "error": "",
+  "photos": []
+ },
+ "pa-noon-years-eve": {
+  "url": "https://www.paloalto.gov/Events-Directory/Library/Noon-Years-Eve-Celebration",
+  "final_url": "https://www.paloalto.gov/Events-Directory/Library/Noon-Years-Eve-Celebration",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Noon Year's Eve Celebration!",
+  "og_image": "https://www.paloalto.gov/files/assets/public/v/1/library/events/noon-years-eve.jpg?w=1200",
+  "image_candidates": [
+   "https://www.paloalto.gov/files/assets/public/v/1/library/events/noon-years-eve.jpg?dimension=pageimage&w=480",
+   "https://maps.gstatic.com/mapfiles/api-3/images/spotlight-poi3.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2633!3i6352!4i256!2m3!1e0!2sm!3i806573614!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=129250",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2634!3i6352!4i256!2m3!1e0!2sm!3i806573614!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=55621",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2634!3i6353!4i256!2m3!1e0!2sm!3i806573614!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=103101"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "free"
+  ],
+  "dates": [
+   "Thursday, December 31, 2026",
+   "Thursday, December 31"
+  ],
+  "text": "Home\n/\nNoon Year's Eve Celebration!\nNoon Year's Eve Celebration!\nNext date: Thursday, December 31, 2026 | 11:30 AM \n to 12:30 PM\nNot planning to stay up until midnight on New Year's Eve with your little ones? Then join us for a \"Noon\" Year's Eve celebration! We will countdown to noon on Thursday, December 31, complete with a \"ball and bubble\" drop.\nWe'll ring in the new year with crafts, dancing and music, so bring your party hats and noisemakers! Come dressed in party attire if you'd like!\nWhen\n Thursday, December 31, 2026 | 11:30 AM \n - 12:30 PM\nLocation\nAdobe Room\nMitchell Park Community Center, 3700 Middlefield Road, Palo Alto, CA, 94303, \nView Map\nSkip to below map\n 37.4221544,-122.1131263\n 3700 Middlefield Road ,\n Palo Alto, CA 94303\nMitchell Park Community Center\n 3700 Middlefield Road ,\n Palo Alto, CA 94303\n Noon Year's Eve Celebration!\nGoogle Map Instructions\nPress arrow keys to pan\nPress plus or minus keys to zoom\nShortcut keys\nPress M for roadmap view\nPress S for satellite view\nPress H for hybrid view\nPress T for terrain view\n←\nMove left\n→\nMove right\n↑\nMove up\n↓\nMove down\n+\nZoom in\n-\nZoom out\nHome\nJump left by 75%\nEnd\nJump right by 75%\nPage Up\nJump up by 75%\nPage Down\nJump down by 75%\nKeyboard shortcuts\nMap Data\nMap data ©2026 Google\nMap data ©2026 Google\n500 m \nClick to toggle between metric and imperial units\nTerms\nReport a map error\nSkip to above map\nAdd to Calendar\nFields marked as 'Required' must be completed\nEmail Address\n*\n(Required)\nEnter your email address or your friend's email addresses all separated by commas.\nEnter emails\n Event Snapshot\n Cost\nFree\nContact\nAlicia Hulten\nalicia.hulten@paloalto.gov\nTagged as:\nCommunity Events\nBack to top",
+  "error": "",
+  "photos": []
+ },
+ "pa-lunar-new-year": {
+  "url": "https://www.paloalto.gov/Events-Directory/Library/Lunar-New-Year-Celebration",
+  "final_url": "https://www.paloalto.gov/Events-Directory/Library/Lunar-New-Year-Celebration",
+  "status": "ok",
+  "method": "browser",
+  "attempts": [
+   "direct:blocked:403",
+   "browser:ok:200"
+  ],
+  "http": 200,
+  "title": "Lunar New Year Celebration!",
+  "og_image": "https://www.paloalto.gov/files/assets/public/v/1/library/events/lny2027_1780x890.png?w=1200",
+  "image_candidates": [
+   "https://www.paloalto.gov/files/assets/public/v/1/library/events/lny2027_1780x890.png?dimension=pageimagefullwidth&w=1140",
+   "https://maps.gstatic.com/mapfiles/api-3/images/spotlight-poi3.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2634!3i6353!4i256!2m3!1e0!2sm!3i806573614!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=103101",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2633!3i6353!4i256!2m3!1e0!2sm!3i806573614!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=45659",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i2635!3i6352!4i256!2m3!1e0!2sm!3i806573614!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCqyZBf2I1MOw6qEU1q85mbo02WDcNOisg&token=113063"
+  ],
+  "signals": {
+   "sold_out": [],
+   "waitlist": [],
+   "registration_closed": [],
+   "sales_ended": [],
+   "not_on_sale": [],
+   "cancelled": [],
+   "registration_required": [],
+   "deadline": [],
+   "age_limit": []
+  },
+  "prices": [
+   "free"
+  ],
+  "dates": [
+   "Saturday, January 30, 2027"
+  ],
+  "text": "Home\n/\nLunar New Year Celebration!\nLunar New Year Celebration!\nNext date: Saturday, January 30, 2027 | 02:00 PM \n to 04:00 PM\nCelebrate Lunar New Year with the Palo Alto City Library! Join us for a fun-filled event with special performances and crafts. \nLearn More\nWhen\n Saturday, January 30, 2027 | 02:00 PM \n - 04:00 PM\nLocation\nMitchell Park Community Center, 3700 Middlefield Rd., Palo Alto, CA, 94303, \nView Map\nSkip to below map\n 37.4221544,-122.1131263\n 3700 Middlefield Rd. ,\n Palo Alto, CA 94303\nMitchell Park Community Center\n 3700 Middlefield Rd. ,\n Palo Alto, CA 94303\n Lunar New Year Celebration!\nGoogle Map Instructions\nPress arrow keys to pan\nPress plus or minus keys to zoom\nShortcut keys\nPress M for roadmap view\nPress S for satellite view\nPress H for hybrid view\nPress T for terrain view\n←\nMove left\n→\nMove right\n↑\nMove up\n↓\nMove down\n+\nZoom in\n-\nZoom out\nHome\nJump left by 75%\nEnd\nJump right by 75%\nPage Up\nJump up by 75%\nPage Down\nJump down by 75%\nKeyboard shortcuts\nMap Data\nMap data ©2026 Google\nMap data ©2026 Google\n500 m \nClick to toggle between metric and imperial units\nTerms\nReport a map error\nSkip to above map\nAdd to Calendar\nFields marked as 'Required' must be completed\nEmail Address\n*\n(Required)\nEnter your email address or your friend's email addresses all separated by commas.\nEnter emails\nEvent Snapshot\n Cost\nFree\nContact\nCelina Tirona\ncelina.tirona@paloalto.gov\nTagged as:\nCommunity Events\nBack to top",
+  "error": "",
+  "photos": []
+ }
+}
