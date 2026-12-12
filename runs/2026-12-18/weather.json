@@ -1,10 +1,30 @@
 {
  "friday": "2026-12-18",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "days": [
-  {"label": "Friday", "date": "2026-12-18", "source": "unavailable"},
-  {"label": "Saturday", "date": "2026-12-19", "source": "unavailable"},
-  {"label": "Sunday", "date": "2026-12-20", "source": "unavailable"}
+  {
+   "label": "Friday",
+   "date": "2026-12-18",
+   "source": "nws",
+   "high": 62,
+   "condition": "Mostly Sunny"
+  },
+  {
+   "label": "Saturday",
+   "date": "2026-12-19",
+   "source": "open-meteo (early)",
+   "high": 61,
+   "low": 47,
+   "condition": "cloudy"
+  },
+  {
+   "label": "Sunday",
+   "date": "2026-12-20",
+   "source": "open-meteo (early)",
+   "high": 61,
+   "low": 48,
+   "condition": "cloudy"
+  }
  ],
- "line": "**[Weather unavailable. It refreshes every morning; check before sending.]**"
+ "line": "Forecast: Friday mostly sunny (62\u00b0F), Saturday cloudy (61\u00b0F), Sunday cloudy (61\u00b0F)."
 }
