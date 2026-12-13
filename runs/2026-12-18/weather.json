@@ -1,30 +1,30 @@
 {
  "friday": "2026-12-18",
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "days": [
   {
    "label": "Friday",
    "date": "2026-12-18",
    "source": "nws",
    "high": 62,
-   "condition": "Mostly Sunny"
+   "condition": "Patchy Fog then Mostly Sunny",
+   "low": 44
   },
   {
    "label": "Saturday",
    "date": "2026-12-19",
-   "source": "open-meteo (early)",
-   "high": 61,
-   "low": 47,
-   "condition": "cloudy"
+   "source": "nws",
+   "high": 63,
+   "condition": "Patchy Fog then Mostly Sunny"
   },
   {
    "label": "Sunday",
    "date": "2026-12-20",
    "source": "open-meteo (early)",
-   "high": 61,
-   "low": 48,
+   "high": 64,
+   "low": 49,
    "condition": "cloudy"
   }
  ],
- "line": "Forecast: Friday mostly sunny (62\u00b0F), Saturday cloudy (61\u00b0F), Sunday cloudy (61\u00b0F)."
+ "line": "Forecast: Friday patchy fog, mostly sunny (62\u00b0F), Saturday patchy fog, mostly sunny (63\u00b0F), Sunday cloudy (64\u00b0F)."
 }
