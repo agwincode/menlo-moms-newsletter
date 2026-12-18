@@ -1,0 +1,21 @@
+{
+ "events": [
+  {"key": "filoli-holiday-lights", "url": "https://filoli.org/whats-on/events/holiday-lights/", "photos": true},
+  {"key": "filoli-holiday-daytime", "url": "https://filoli.org/whats-on/events/holiday-daytime/", "photos": true},
+  {"key": "filoli-opening-times", "url": "https://filoli.org/visit/opening-times/"},
+  {"key": "illuminodyssey", "url": "https://curiodyssey.org/illuminodyssey10", "photos": true},
+  {"key": "ernies-trains", "url": "https://www.montaloma.org/?p=5616", "photos": true},
+  {"key": "billy-jones-holiday-train", "url": "https://www.bjwrr.org/calendar", "photos": true},
+  {"key": "winter-lodge", "url": "https://www.winterlodge.com/", "photos": true},
+  {"key": "christmas-tree-lane", "url": "https://christmastreelanepaloalto.org/", "photos": true},
+  {"key": "baylug-moah", "url": "https://baylug.org/holiday-show/", "photos": true},
+  {"key": "rwc-light-show", "url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/92129/452?curm=12&cury=2026", "photos": true},
+  {"key": "stanford-theatre-holidays", "url": "https://stanfordtheatre.org/calendars/Happy%20Holidays%202026.html"},
+  {"key": "hiller-noon-years-eve", "url": "https://www.hiller.org/event/noon-years-eve"},
+  {"key": "curiodyssey-noon-years", "url": "https://curiodyssey.org/?p=40226"},
+  {"key": "kodo-stanford", "url": "https://live.stanford.edu/events/26-27season/memorial-auditorium/kodo-luminance/"},
+  {"key": "pact-snow-white", "url": "https://pact.showare.com/eventperformances.asp?evt=54"},
+  {"key": "pact-snow-white-city", "url": "https://www.paloalto.gov/Events-Directory/Community-Services/Snow-White"},
+  {"key": "stanford-anastasia", "url": "https://live.stanford.edu/partner-events/department-of-music/202627-season/winter/anastasia/"}
+ ]
+}
