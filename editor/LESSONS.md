@@ -101,3 +101,16 @@ standing rule, move it into RULES.md or STYLE.md.
   gaps lose to a short, complete list.
 - She dropped Don't Miss (Menlo Park winter classes), Noon Year's Eve in Sausalito and the Next Weekend paragraph, and
   moved CuriOdyssey camp into On the Horizon. The forecast line didn't run either. A December issue runs short.
+
+## 2026-12-18 issue (sent Thu Dec 17) vs. drafts/2026-12-18.md
+- The whole lineup (5 cards), all 6 This Weekend lines and both Mark Your Calendar items ran verbatim, in order. A short,
+  organizer-verified December draft with no closing lines needed no cuts.
+- She cut Don't Miss again (Menlo Park winter swim lessons), the second December week in a row a city-rec registration
+  item was dropped (winter classes on Dec 11). Over the holidays, leave city class and swim registrations out of Don't Miss.
+- She added "if you're around" to the hook on the last weekend before Christmas. On holiday weekends, write the hook for
+  families who stayed in town rather than assuming everyone is home.
+- She rewrote the forecast in her own words ("Bundle up! low in 40s and high in 60s. Friday patchy fog, mostly sunny,
+  Saturday mostly sunny, Sunday cloudy.") after the Sunday refresh. Keep the weather.json line as the placeholder (we
+  never write temperatures ourselves); expect her to reword it.
+- The Hip-Hop Nutcracker card ran with no Cost line at all and the $81 aggregator price stayed out. A card missing only
+  its price can still lead the lineup when dates and tickets are confirmed.
