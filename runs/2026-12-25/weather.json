@@ -1,31 +1,31 @@
 {
  "friday": "2026-12-25",
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "days": [
   {
    "label": "Friday",
    "date": "2026-12-25",
    "source": "nws",
-   "high": 59,
-   "condition": "Chance Light Rain",
-   "low": 41
+   "high": 61,
+   "condition": "Light Rain Likely",
+   "low": 44
   },
   {
    "label": "Saturday",
    "date": "2026-12-26",
-   "source": "open-meteo (early)",
-   "high": 59,
-   "low": 49,
-   "condition": "showers"
+   "source": "nws",
+   "high": 62,
+   "condition": "Light Rain Likely",
+   "low": 44
   },
   {
    "label": "Sunday",
    "date": "2026-12-27",
    "source": "open-meteo (early)",
-   "high": 59,
-   "low": 46,
-   "condition": "cloudy"
+   "high": 58,
+   "low": 48,
+   "condition": "mostly sunny"
   }
  ],
- "line": "Forecast: Friday chance of light rain (59\u00b0F), Saturday showers (59\u00b0F), Sunday cloudy (59\u00b0F)."
+ "line": "Forecast: Friday light rain likely (61\u00b0F), Saturday light rain likely (62\u00b0F), Sunday mostly sunny (58\u00b0F)."
 }
