@@ -1,0 +1,510 @@
+{
+ "friday": "2027-01-01",
+ "run_at": "2026-12-25T20:35:20",
+ "ok": 32,
+ "total": 33,
+ "sources": [
+  {
+   "id": "menlo-park-events",
+   "url": "https://www.menlopark.gov/Events",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 2992,
+   "links": 254,
+   "secs": 5,
+   "attempts": [
+    "direct:blocked:403",
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "palo-alto-events",
+   "url": "https://www.paloalto.gov/Events-Directory",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 4420,
+   "links": 300,
+   "secs": 5,
+   "attempts": [
+    "direct:blocked:403",
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "funcheap-redwood-city",
+   "url": "https://sf.funcheap.com/region/redwood-city/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 3817,
+   "links": 73,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "downtown-menlo",
+   "url": "https://downtownmenlo.com/explore/events",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 2380,
+   "links": 16,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "filoli",
+   "url": "https://filoli.org/events/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 2285,
+   "links": 63,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "filoli-autumn-days",
+   "url": "https://filoli.org/whats-on/events/autumn-days/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 1851,
+   "links": 56,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "gamble-garden",
+   "url": "https://www.gamblegarden.org/events/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 3342,
+   "links": 45,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "hidden-villa",
+   "url": "https://www.hiddenvilla.org/calendar/upcoming/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 14361,
+   "links": 108,
+   "secs": 1,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "keplers",
+   "url": "https://www.keplers.org/youth-events",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 15805,
+   "links": 56,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "palo-alto-zoo",
+   "url": "https://www.paloaltozoo.org/visit",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 5304,
+   "links": 94,
+   "secs": 4,
+   "attempts": [
+    "direct:blocked:403",
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "guild-theatre",
+   "url": "https://www.guildtheatre.com/calendar",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 20120,
+   "links": 155,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "canopy",
+   "url": "https://canopy.org/events/",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 10554,
+   "links": 107,
+   "secs": 4,
+   "attempts": [
+    "direct:blocked:403",
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "stanford-athletics",
+   "url": "https://gostanford.com/calendar",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 28256,
+   "links": 300,
+   "secs": 5,
+   "attempts": [
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "stanford-live-family",
+   "url": "https://live.stanford.edu/events/categories/family",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 10036,
+   "links": 101,
+   "secs": 4,
+   "attempts": [
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "computer-history-museum",
+   "url": "https://computerhistory.org/events/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 1740,
+   "links": 62,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "hiller",
+   "url": "https://www.hiller.org/calendar/",
+   "status": "blocked",
+   "method": "browser",
+   "http": 403,
+   "chars": 19,
+   "links": 0,
+   "secs": 3,
+   "attempts": [
+    "direct:blocked:403",
+    "browser:blocked:403"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "midpen",
+   "url": "https://www.openspace.org/events",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 3091,
+   "links": 104,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "springline",
+   "url": "https://springline.com/lifestyle/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 6101,
+   "links": 98,
+   "secs": 1,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "macaroni-kid",
+   "url": "https://paloalto.macaronikid.com/events",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 11054,
+   "links": 133,
+   "secs": 5,
+   "attempts": [
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "funcheap-peninsula",
+   "url": "https://sf.funcheap.com/region/peninsula/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 11267,
+   "links": 98,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "mommy-poppins",
+   "url": "https://mommypoppins.com/san-francisco-bay-area",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 6708,
+   "links": 122,
+   "secs": 1,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "pact",
+   "url": "https://pact.showare.com/",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 4035,
+   "links": 47,
+   "secs": 4,
+   "attempts": [
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "smc-library",
+   "url": "https://smcl.bibliocommons.com/v2/events?content_type=EVENTS",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 13316,
+   "links": 152,
+   "secs": 4,
+   "attempts": [
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "mp-gymnastics",
+   "url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Recreation-and-sports/Gymnastics",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 3765,
+   "links": 245,
+   "secs": 4,
+   "attempts": [
+    "direct:blocked:403",
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "mp-activity-guide",
+   "url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Activity-guide",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 3908,
+   "links": 250,
+   "secs": 7,
+   "attempts": [
+    "direct:blocked:403",
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "mp-registration",
+   "url": "https://cityofmenlopark.perfectmind.com/26116/Clients/BookMe4?widgetId=15f6af07-39c5-473e-b053-96653f77a406",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 876,
+   "links": 1,
+   "secs": 4,
+   "attempts": [
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "inmenlo",
+   "url": "https://inmenlo.com/feed/",
+   "status": "ok",
+   "method": "rss",
+   "http": 200,
+   "chars": 7526,
+   "links": 10,
+   "secs": 0,
+   "attempts": [],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "bottlerock",
+   "url": "https://www.bottlerocknapavalley.com/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 8528,
+   "links": 32,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "outside-lands",
+   "url": "https://www.sfoutsidelands.com/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 1000,
+   "links": 20,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "maker-faire",
+   "url": "https://makerfaire.com/bay-area/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 8122,
+   "links": 68,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "hmb-pumpkin-fest",
+   "url": "https://hmbpumpkinfest.com/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 3348,
+   "links": 87,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "stern-grove",
+   "url": "https://www.sterngrove.org/",
+   "status": "ok",
+   "method": "browser",
+   "http": 200,
+   "chars": 806,
+   "links": 32,
+   "secs": 5,
+   "attempts": [
+    "direct:thin:200",
+    "browser:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  },
+  {
+   "id": "la-honda-fair",
+   "url": "https://www.visithalfmoonbay.org/events/la-honda-art-music-fair/",
+   "status": "ok",
+   "method": "direct",
+   "http": 200,
+   "chars": 6155,
+   "links": 98,
+   "secs": 0,
+   "attempts": [
+    "direct:ok:200"
+   ],
+   "error": "",
+   "retired": false
+  }
+ ],
+ "weather": "Forecast: Friday showers (54\u00b0F), Saturday cloudy (54\u00b0F), Sunday light drizzle (58\u00b0F)."
+}
