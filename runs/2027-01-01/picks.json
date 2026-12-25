@@ -1,0 +1,20 @@
+{
+ "events": [
+  {"key": "filoli-thistlewyck", "url": "https://filoli.org/?p=19741", "photos": true},
+  {"key": "filoli-holiday-lights", "url": "https://filoli.org/?p=19757", "photos": true},
+  {"key": "filoli-holiday-daytime", "url": "https://filoli.org/whats-on/events/holiday-daytime/"},
+  {"key": "filoli-opening-times", "url": "https://filoli.org/visit/opening-times/"},
+  {"key": "filoli-winter", "url": "https://filoli.org/winter"},
+  {"key": "first-day-hike-murray-ranch", "url": "https://www.parks.ca.gov/EventDetails/18203", "photos": true},
+  {"key": "first-day-hikes-list", "url": "https://www.parks.ca.gov/?page_id=30737"},
+  {"key": "sfco-rising-stars", "url": "https://www.eventbrite.com/e/mainstage-2-rising-stars-a-new-years-celebration-tickets-2006475069947", "photos": true},
+  {"key": "christmas-in-the-park-sj", "url": "https://christmasinthepark.com", "photos": true},
+  {"key": "illuminodyssey", "url": "https://curiodyssey.org/illuminodyssey10", "photos": true},
+  {"key": "baylug-moah", "url": "https://baylug.org/holiday-show/", "photos": true},
+  {"key": "winter-lodge", "url": "https://www.winterlodge.com/", "photos": true},
+  {"key": "rwc-light-show", "url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/92129/452?curm=12&cury=2026"},
+  {"key": "kodo-stanford", "url": "https://live.stanford.edu/events/26-27season/memorial-auditorium/kodo-luminance/"},
+  {"key": "pact-snow-white", "url": "https://pact.showare.com/eventperformances.asp?evt=54"},
+  {"key": "stanford-anastasia", "url": "https://live.stanford.edu/partner-events/department-of-music/202627-season/winter/anastasia/"}
+ ]
+}
