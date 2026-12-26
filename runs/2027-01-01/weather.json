@@ -1,31 +1,31 @@
 {
  "friday": "2027-01-01",
- "fetched": "2026-12-25",
+ "fetched": "2026-12-26",
  "days": [
   {
    "label": "Friday",
    "date": "2027-01-01",
-   "source": "open-meteo (early)",
-   "high": 54,
-   "low": 44,
-   "condition": "showers"
+   "source": "nws",
+   "high": 56,
+   "condition": "Light Rain",
+   "low": 39
   },
   {
    "label": "Saturday",
    "date": "2027-01-02",
    "source": "open-meteo (early)",
    "high": 54,
-   "low": 43,
+   "low": 41,
    "condition": "cloudy"
   },
   {
    "label": "Sunday",
    "date": "2027-01-03",
    "source": "open-meteo (early)",
-   "high": 58,
-   "low": 44,
-   "condition": "light drizzle"
+   "high": 60,
+   "low": 46,
+   "condition": "showers"
   }
  ],
- "line": "Forecast: Friday showers (54\u00b0F), Saturday cloudy (54\u00b0F), Sunday light drizzle (58\u00b0F)."
+ "line": "Forecast: Friday light rain (56\u00b0F), Saturday cloudy (54\u00b0F), Sunday showers (60\u00b0F)."
 }
