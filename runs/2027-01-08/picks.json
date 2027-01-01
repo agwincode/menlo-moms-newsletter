@@ -1,0 +1,20 @@
+{
+ "events": [
+  {"key": "filoli-holiday-lights", "url": "https://filoli.org/?p=19757", "photos": true},
+  {"key": "filoli-holiday-daytime", "url": "https://filoli.org/whats-on/events/holiday-daytime/"},
+  {"key": "filoli-tickets", "url": "https://filoli.org/visit/tickets/"},
+  {"key": "physics-show", "url": "https://www.thephysicsshow.com/", "photos": true},
+  {"key": "physics-show-directions", "url": "https://www.thephysicsshow.com/directions"},
+  {"key": "illuminodyssey", "url": "https://curiodyssey.org/illuminodyssey10", "photos": true},
+  {"key": "baylug-moah", "url": "https://baylug.org/holiday-show/", "photos": true},
+  {"key": "scct-puffs", "url": "https://sancarloschildrenstheater.com/", "photos": true},
+  {"key": "scct-season", "url": "https://sancarloschildrenstheater.com/2026-2027-season/"},
+  {"key": "fas-farm-animals", "url": "https://familyadventuresquad.org/adventures/p/south-bay-farm-animals-hike", "photos": true},
+  {"key": "stanford-mbb-fsu", "url": "https://gostanford.com/sports/mens-basketball/schedule", "photos": true},
+  {"key": "pact-three-little-pigs", "url": "https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Childrens-Theatre/Productions/Main-Stage-Productions"},
+  {"key": "pact-showare", "url": "https://pact.showare.com/"},
+  {"key": "san-carlos-week-of-family", "url": "https://www.sancarlosweekofthefamily.org/2027events/"},
+  {"key": "kodo-stanford", "url": "https://live.stanford.edu/events/26-27season/memorial-auditorium/kodo-luminance/"},
+  {"key": "winter-lodge", "url": "https://www.winterlodge.com/"}
+ ]
+}
